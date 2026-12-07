@@ -2,7 +2,7 @@
 
 Predict whether a news link comes from **Fox News** or **NBC News** from its headline words
 alone (the leaderboard strips host, section and any word containing a digit, e.g.
-`/biden-signs-infrastructure-bill`).
+`/arkansas-man-sentenced-life-parole-mass-shooting-grocery-store`).
 
 Final model: an equal-weight ensemble of three classifiers trained on about 639k headlines
 (course links, our sitemap crawl, and teammate Sihan Wang's crawl including Fox live blogs).

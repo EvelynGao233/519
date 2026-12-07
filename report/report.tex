@@ -57,7 +57,7 @@
 
 \section{Introduction}
 
-The task is binary: given only the headline part of a news link (for example \nolinkurl{/biden-signs-infrastructure-bill}), predict whether the article is from Fox News or NBC News. The leaderboard strips the website name, the section and every word containing a digit, so a model sees nothing but headline words. Three rules of the backend shaped our design: inference runs on CPU in under 7 minutes with only numpy, pandas, torch 2.9.1, torchvision, scikit-learn and opencv (no \texttt{transformers}); the model is built with no arguments and \texttt{model.pt} is loaded as a state dict, so every tensor needs a shape fixed in code; and \texttt{prepare\_data} must return one input per row, so all cleaning happens offline.
+The task is binary: given only the headline part of a news link (for example \nolinkurl{/arkansas-man-sentenced-life-parole-mass-shooting-grocery-store}), predict whether the article is from Fox News or NBC News. The leaderboard strips the website name, the section and every word containing a digit, so a model sees nothing but headline words. Three rules of the backend shaped our design: inference runs on CPU in under 7 minutes with only numpy, pandas, torch 2.9.1, torchvision, scikit-learn and opencv (no \texttt{transformers}); the model is built with no arguments and \texttt{model.pt} is loaded as a state dict, so every tensor needs a shape fixed in code; and \texttt{prepare\_data} must return one input per row, so all cleaning happens offline.
 
 \textbf{Highlights.}
 \begin{itemize}
@@ -99,7 +99,7 @@ Training subset: Fox 2022+, NBC 2015+, live blogs & 261,512 & 372,512 & 634,024 
 
 \subsection{Model design}
 
-Table~\ref{tab:models} lists the iterations; each row changes one thing.
+Table~\ref{tab:models} lists the iterations and Fig.~\ref{fig:curves}c plots them; each row changes one thing.
 
 \begin{table}[h]
 \centering\small
@@ -110,15 +110,15 @@ Step & Model & Training data & val20 (unseen) & Leaderboard \\
 \midrule
 0 & Provided baseline: hashed bag-of-words EmbeddingBag + MLP & 3.7k provided & 73.9\% & 75.5\% \\
 1 & Hashed TF-IDF (word 1--3, char 1--5, length) + logistic regression & 3.7k provided & 82.1\% & -- \\
-2 & Same TF-IDF model & 637k & 88.5\% & 96.95\% \\
-3 & fastText-style network: sub-word EmbeddingBag + MLP & 637k & 88.4\% & -- \\
+2 & Same TF-IDF model & 639k & 88.5\% & 96.95\% \\
+3 & fastText-style network: sub-word EmbeddingBag + MLP & 636k & 88.4\% & -- \\
 4 & DistilBERT-base-uncased, fine-tuned, ported to plain PyTorch & 636k & 88.5\% & -- \\
-5 & \textbf{Ensemble of 2--4: mean of $P(\text{NBC})$ (final)} & 637k & \textbf{89.9\%} & \textbf{96.09\%} \\
+5 & \textbf{Ensemble of 2--4: mean of $P(\text{NBC})$ (final)} & 636--639k & \textbf{89.9\%} & \textbf{96.09\%} \\
 \midrule
 -- & TF-IDF + exact-match lookup of 2.16M crawled headlines (not final) & 2.16M & 88.4\% & 98.21\% \\
 \bottomrule
 \end{tabular}}
-\caption{Model iterations. val20 excludes every val20 headline from training. Leaderboard: 8,000 hidden links.}
+\caption{Model iterations. Training data for steps 2--5 is what the submitted weights used: the 634,024 links of the training subset in Table~\ref{tab:data} plus the 4,661 provided links (638,685) for TF-IDF; the two neural models were trained before the teammate links were added and never saw val20 (636k). val20 scores come from the same recipes with every val20 headline removed (TF-IDF: 637,754 links). Leaderboard: 8,000 hidden links.}
 \label{tab:models}
 \end{table}
 
@@ -133,7 +133,7 @@ Step & Model & Training data & val20 (unseen) & Leaderboard \\
 \begin{figure}[h]
 \centering
 \includegraphics[width=\linewidth]{fig_curves.pdf}
-\caption{(a) TF-IDF accuracy on val20 against training-set size; balanced points use equal links per class. (b) val20 accuracy per epoch for the two neural models. Dashed: provided baseline.}
+\caption{(a) TF-IDF accuracy on val20 against training-set size; balanced points use equal links per class. (b) val20 accuracy per epoch for the two neural models. (c) val20 accuracy for each step of Table~\ref{tab:models}. Dashed: provided baseline. The star in (a) is a separate training run (88.4\%) from step~2 of Table~\ref{tab:models} (88.5\%).}
 \label{fig:curves}
 \end{figure}
 
@@ -141,9 +141,9 @@ Step & Model & Training data & val20 (unseen) & Leaderboard \\
 
 The metric is accuracy, as on the leaderboard; val20 is nearly balanced, so accuracy is not misleading. We selected models in three stages: grouped 5-fold CV on the provided links for features and hyperparameters; val20 for anything trained on the scraped pool (for a fair comparison we retrained the provided baseline on the same 80\%: 73.9\% on val20, 74.7\% in CV); and a run of the course's \texttt{eval\_project\_b.py} on our three files before every submission, which checks that every buffer loads, the row count matches and the runtime fits. We submitted only after a change helped on val20, and chose the final model on val20, not on the leaderboard.
 
-\textbf{Results.} Figure~\ref{fig:curves}a shows that each tripling of the training set adds about 3 points below 60k links and about 1 point above, with no plateau at 637k; 3,731 provided links alone (82.1\%) beat 4,000 scraped links (78.0\%), which we read as distribution match. Every pair of models beats each single model on val20 (TF-IDF + fastText 89.5\%, TF-IDF + DistilBERT 89.4\%, fastText + DistilBERT 88.9\%), and all three together are best at 89.9\%, 16 points above the baseline. With 959 validation links one standard error is about 1 point, so the 1.4-point ensemble gain is real but modest. The submitted weights add val20 back into the training data, so they score 93.0\% on val20; the 89.9\% comes from the same recipe with val20 excluded.
+\textbf{Results.} Figure~\ref{fig:curves}a shows that each tripling of the training set adds about 3 points below 60k links and about 1 point above, with no plateau at 636k; 3,731 provided links alone (82.1\%) beat 4,000 scraped links (78.0\%), which we read as distribution match. Every pair of models beats each single model on val20 (TF-IDF + fastText 89.5\%, TF-IDF + DistilBERT 89.4\%, fastText + DistilBERT 88.9\%), and all three together are best at 89.9\%, 16 points above the baseline. With 959 validation links one standard error is about 1 point, so the 1.4-point ensemble gain is modest and not significant on its own, but it is consistent: every pair of models (88.9--89.5\%) also beats every single model. The submitted TF-IDF member was retrained with val20 added back, so the submitted ensemble scores 93.0\% on val20; the 89.9\% comes from the same recipe with val20 excluded from all three.
 
-\textbf{Ablations} (TF-IDF, 637k links, val20). Natural class ratio (58.8\% NBC) 88.4\%; \texttt{class\_weight=balanced} 87.9\%; downsampled to 250k per class 86.7\%; provided links up-weighted $3\times$ or $10\times$ 88.3\%. Balancing hurt: the extra NBC links carried more signal than the skewed prior cost.
+\textbf{Ablations} (TF-IDF, 636k links, val20). Natural class ratio (58.8\% NBC) 88.4\%; \texttt{class\_weight=balanced} 87.9\%; downsampled to 250k per class 86.7\%; provided links up-weighted $3\times$ or $10\times$ 88.3\%. Balancing hurt: the extra NBC links carried more signal than the skewed prior cost.
 
 \section{Exploratory Components}
 
@@ -153,23 +153,22 @@ The metric is accuracy, as on the leaderboard; val20 is nearly balanced, so accu
 
 \subsection{Datasets: 2.16 million labelled headlines}
 
-The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy still rising at 637k. Our dataset (Table~\ref{tab:data}) is collected entirely from public sitemaps with a polite, cached crawler, labelled by host, reduced exactly as the leaderboard reduces test links, and deduplicated, with ambiguous headlines removed. Each row keeps the article date, which makes time-based analyses like the one below possible. Fox outnumbers NBC about 2.8 to 1. We release it as parquet together with our train80/val20 split, and every step is rebuilt by \texttt{src/crawl.py} and \texttt{src/build\_dataset.py}.
+The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy still rising at 636k. Our dataset (Table~\ref{tab:data}) is collected entirely from public sitemaps with a polite, cached crawler, labelled by host, reduced exactly as the leaderboard reduces test links, and deduplicated, with ambiguous headlines removed. Each row keeps the article date, which makes time-based analyses like the one below possible. Fox outnumbers NBC about 2.8 to 1. We release it as parquet together with our train80/val20 split, and every step is rebuilt by \texttt{src/crawl.py} and \texttt{src/build\_dataset.py}.
 
 \subsection{Analysis: memorization, scale and drift}
 
 \textbf{Question.} How much of a leaderboard score is generalization, and how much is recall of headlines already seen in training? \textbf{Design.} We placed an exact-match lookup of all 2.16M crawled headlines in front of the TF-IDF model, submitted it once, and compared it with the same model without the lookup on both the leaderboard and val20.
 
-\textbf{Recall, not learning.} The lookup raised the leaderboard from 96.95\% to 98.21\% while val20 stayed at 88.4\%. If lookup hits are always right and misses score 88.4\%, then $0.982 = f + (1-f)\cdot 0.884$ gives $f \approx 0.85$: about 85\% of test headlines appear verbatim in public sitemaps. Growing the lookup from 637k to 2.16M headlines added only 0.09 points, so the missing test headlines are not in the older archive. The same effect explains why every model trained on scraped data scores far higher on the leaderboard than on val20, and why the leaderboard ranks models by memorization: the ensemble scored 96.34\%, \emph{below} the TF-IDF model alone (96.95\%), although it is 1.4 points better on unseen headlines. The final TF-IDF is weakly regularized and gets 98.4\% of its own training headlines right, while the neural models are stopped at their best val20 epoch and averaging dilutes the recall. Sihan Wang's parallel wide-and-deep network, trained 8 epochs without early stopping, shows the same pattern: 97.84\% on the leaderboard, about 85\% on his held-out headlines. We kept the ensemble because val20 measures the ability we care about.
+\textbf{Recall, not learning.} The lookup raised the leaderboard from 96.95\% to 98.21\% while val20 stayed at 88.4\%. If lookup hits are always right and misses score 88.4\%, then $0.982 = f + (1-f)\cdot 0.884$ gives $f \approx 0.85$: about 85\% of test headlines appear verbatim in public sitemaps. Growing the lookup from 637k to 2.16M headlines added only 0.09 points, so the missing test headlines are not in the older archive. The same effect explains why every model trained on scraped data scores far higher on the leaderboard than on val20, and why the leaderboard ranks models by memorization: the ensemble scored 96.09\%, \emph{below} the TF-IDF model alone (96.95\%), although it is 1.4 points better on unseen headlines. The final TF-IDF is weakly regularized and gets 98.4\% of its own training headlines right, while the neural models are stopped at their best val20 epoch and averaging dilutes the recall. Sihan Wang's parallel wide-and-deep network, trained 8 epochs without early stopping, shows the same pattern: 97.84\% on the leaderboard, about 85\% on his held-out headlines. We kept the ensemble because val20 measures the ability we care about.
 
 \textbf{Fox changed how it writes links.} On 8,000 random scraped links, 4,915 of them Fox articles from 2014--2021, the ensemble scores only 51.9\%. Older Fox slugs keep function words (\nolinkurl{texas-man-accused-of-attempting-to-kill-judge-found-guilty}); post-2022 Fox slugs drop them, so a model trained on recent links reads old Fox headlines as NBC. The test set follows the provided links, which we recover almost entirely from the 2022+ crawl, so this drift does not hurt our score. It does show that the classifier partly learns each outlet's URL style rather than its editorial voice.
 
 \textbf{Limitations.} val20 has 959 links, so differences under about 2 points are uncertain, and we picked the best epoch of the two neural models on val20, which flatters them slightly. A time-split evaluation would show how fast accuracy decays as URL styles change. Next steps: ensemble weights fitted by cross-validation, a larger transformer within the CPU budget, and article titles scraped from the pages, which carry words the slugs drop.
 
 \section{Team Contributions}
-% TODO: each member please confirm or edit your own line.
 \begin{itemize}
     \item \textbf{Yuxin Gao}: sitemap crawler and dataset pipeline, TF-IDF and fastText models, DistilBERT fine-tuning and plain-PyTorch port, ensemble packaging and leaderboard submissions, memorization and drift analyses, report.
-    \item \textbf{Sihan Wang}: second sitemap crawl and Internet Archive CDX recovery of Fox live-blog links, parallel wide-and-deep model (\url{https://github.com/33sihan/519-final-project}).
+    \item \textbf{Sihan Wang}: second sitemap crawl and Internet Archive CDX recovery of Fox live-blog links, parallel wide-and-deep model (\url{https://github.com/33sihan/519-final-project}), demo script (\texttt{experiments/demo.py}), video data and demo segments, review of the report and slides.
     \item \textbf{Yifan Wei}: TF-IDF feature and classifier experiments and an independent crawl (\url{https://github.com/yifan9898/cis5190-projB}).
 \end{itemize}
 
@@ -179,7 +178,6 @@ The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy stil
 \section{(Optional, not included within 5 page limit) Acknowledgments of help received from outside of the project team}
 
 \textbf{Use of AI tools.} We used Claude Code (Anthropic) as a coding assistant: to help write and debug the sitemap crawler, the dataset builder, the training scripts, the plain-PyTorch DistilBERT port and its verification script, the plotting scripts, and to help draft and edit this report. We reviewed, ran and can explain all submitted code, and every number in this report comes from our own runs (\texttt{experiments/results/}). No LLM was used to label data: every label is the link's host. The hidden test set was never used to prompt or train anything; the only use of the leaderboard beyond scoring our models was the single lookup submission analysed in \S3.3, which is not our final model.
-% TODO: teammates, add any AI tools you used and what for.
 
 \textbf{Leaderboard note.} The leaderboard keeps each team's best score, so our Group ID's top entry is the lookup submission (98.21\%) or the teammate model (97.84\%), not our final ensemble (96.09\%). Both are described above; the ensemble in \texttt{submission\_final/} is the model we stand behind.
 
