@@ -53,7 +53,7 @@ src/
 notebooks/finetune_distilbert.ipynb   DistilBERT fine-tuning on a Colab T4
 experiments/          CV comparisons, learning curve, ensemble evaluation, BERT port check,
                       explore diversity analysis, demo, results/ (logs and JSON behind every number)
-report/               report source (report.tex) and figure
+report/               final report (report.pdf), its source (report.tex) and figure
 data/raw/url_train.csv            provided links
 data/splits/{train80,val20}.csv   our split of the provided links
 ```
