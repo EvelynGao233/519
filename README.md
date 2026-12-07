@@ -131,6 +131,11 @@ python experiments/explore_diversity_val20.py --tfidf <honest tfidf model.pt> \
     --nn submission_nn/model.pt --bert submission_bert/model.pt --explore <honest explore model.pt>
 ```
 
+`experiments/results/explore_val20_member_probs.csv` holds each model's P(NBC) on val20.
+The `fasttext`, `bert` and `explore` columns come from models that never saw val20 (the numbers in report §3.4).
+The `tfidf` column is the submitted TF-IDF, which was retrained with val20 added back, so its 99.1% on val20
+is not a held-out score; the honest TF-IDF scores 88.5%.
+
 Training code, scrapers and the honest explore weights recipe (`train_linear.py --exclude data/splits/val20.csv`)
 are in [yifan9898/cis5190-projB](https://github.com/yifan9898/cis5190-projB).
 
