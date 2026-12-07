@@ -1,16 +1,24 @@
+# environment
 .venv/
 __pycache__/
-*.zip
+
+# course starter files (download from the course page)
 starter/
-experiments/*.pt
+*.zip
+
+# data rebuilt by src/crawl.py and src/build_dataset.py, or published on Hugging Face
 data/scraped/
 data/processed/
+data/teammate/
 colab/
-experiments/archive/
-experiments/*.pt
+hf_upload/
+
+# weights (on Hugging Face; only the 16 MB TF-IDF model is kept in git)
 *.pt
 !submission/model.pt
-experiments/speed8000.csv
+
+# scratch experiment outputs
+experiments/archive/
+experiments/final_heldout/
 experiments/final_honest/
-hf_upload/
-data/teammate/
+experiments/speed8000.csv

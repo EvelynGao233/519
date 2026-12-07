@@ -1,7 +1,7 @@
-"""Honest val20 accuracy of each model and of their probability average.
+"""val20 accuracy of each model and of their probability average.
 
 All models here were trained with every val20 headline removed. The ensemble is an
-unweighted mean of P(NBC) (no weights tuned on val20, so the score stays honest).
+unweighted mean of P(NBC) (no weights are tuned on val20, so the score is a fair held-out estimate).
 
   python experiments/ensemble_eval.py --linear experiments/tmp.pt --nn experiments/nn_lr2e-3.pt [--bert submission_bert/model.pt]
 """

@@ -1,7 +1,7 @@
 """Write compact (text,label) CSVs for the Colab DistilBERT notebook.
 
   colab/train_honest.csv  same 637k training rows as the linear / NN models, with every
-                          val20 headline removed (honest evaluation)
+                          val20 headline removed
   colab/val20.csv         the 959 held-out links as model inputs + labels
 
 `text` is exactly what submission/preprocess.py feeds the model at test time.

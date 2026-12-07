@@ -1,6 +1,6 @@
 """Shared text utilities.
 
-`reduce_url` reproduces EXACTLY what the leaderboard does to test links
+`reduce_url` reproduces exactly what the leaderboard does to test links
 (copied from `_hide_answers` in eval_project_b.py), so training inputs match
 test inputs. `label_from_url` gives the training label from the host name.
 """

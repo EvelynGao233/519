@@ -1,12 +1,12 @@
-"""Assemble the 3-model ensemble into ONE model.py + ONE model.pt (submission_final/).
+"""Assemble the 3-model ensemble into one model.py + one model.pt (submission_final/).
 
 The leaderboard imports a single model.py by path, so the three sub-models' code is
 merged into one file (names prefixed where they would clash), and the three state dicts
 are merged under the prefixes tfidf. / fasttext. / bert. -- the FAQ's recipe for ensembles.
 
   python src/build_final.py                       # final weights
-  python src/build_final.py --linear experiments/tmp.pt --out-dir experiments/final_honest
-                                                  # honest variant (no val20 in any sub-model)
+  python src/build_final.py --linear experiments/tmp.pt --out-dir experiments/final_heldout
+                                                  # held-out variant (no val20 in any sub-model)
 """
 from __future__ import annotations
 

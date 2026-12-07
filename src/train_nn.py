@@ -5,7 +5,7 @@
       --exclude data/splits/val20.csv --eval data/splits/val20.csv \
       --out submission_nn/model.pt
 
-Honest protocol: --exclude removes every val20 headline from training, so the val20
+Held-out protocol: --exclude removes every val20 headline from training, so the val20
 score is accuracy on headlines the model has never seen. The best epoch on val20 is kept.
 """
 from __future__ import annotations

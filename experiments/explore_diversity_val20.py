@@ -1,13 +1,13 @@
 """Does the explore model (TF-IDF + slug meta features, trained on section-aligned data) add diversity
-to the three-model ensemble? Measured on val20. The explore model is NOT part of the submitted ensemble.
+to the three-model ensemble? Measured on val20. The explore model is not part of the submitted ensemble.
 
   python experiments/explore_diversity_val20.py \
-      --tfidf <honest tfidf model.pt> --nn submission_nn/model.pt \
-      --bert submission_bert/model.pt --explore <honest explore model.pt>
+      --tfidf <held-out tfidf model.pt> --nn submission_nn/model.pt \
+      --bert submission_bert/model.pt --explore <held-out explore model.pt>
 
 Every model must be trained with val20 removed. The TF-IDF model.pt on Hugging Face was refit with val20
-included, so it overstates its val20 accuracy and distorts error overlap; use the honest TF-IDF run instead.
-The honest explore weights come from experiments/train_linear.py in github.com/yifan9898/cis5190-projB,
+included, so it overstates its val20 accuracy and distorts error overlap; use a TF-IDF trained with --exclude data/splits/val20.csv instead.
+The held-out explore weights come from experiments/train_linear.py in github.com/yifan9898/cis5190-projB,
 run with --exclude data/splits/val20.csv.
 
 Prints single-model accuracy, pairwise error overlap, every ensemble combination, and a McNemar paired test
