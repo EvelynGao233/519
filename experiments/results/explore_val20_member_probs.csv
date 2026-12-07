@@ -1,0 +1,960 @@
+text,y,tfidf,fasttext,bert,explore
+california president results,1,0.99252385,0.99042445,0.99635243,0.9761619
+james bonds signature weapon erased amazon studios short lived campaign igniting backlash,0,0.0153178,0.0032588034,0.00025363255,0.013019302
+project founder nikole hannah jones condemns attacks against harvard president how racism works,0,0.009506183,0.0011570948,0.76902235,0.01822147
+boston whistleblower warns migrant crime spillover trumps crackdown looms,0,0.048973724,4.3264088e-05,0.001957013,0.028478635
+meet congressional black caucus consultant paid lavishly target hbcus ccp,0,0.20351009,0.015435614,0.053327378,0.51743186
+pirro hails trumps dc crime crackdown blueprint america after dramatic results,0,0.0011703762,0.0004369831,0.00013320212,0.021966202
+afghanistan says killed pakistani soldiers overnight border operati,1,0.9365252,0.93795544,0.99602985,0.9080786
+best space heaters,1,0.9363086,0.9808373,0.9899796,0.9888657
+virginia parents crush fundraising goal for trans locker room fight after judge ordered massive bond,0,0.0141023975,0.00032880675,0.0005402477,0.0011894137
+sean diddy combs prison release,1,0.93666595,0.83295,0.8829796,0.90012586
+maryland gov wes moore brushes off top state democrats warning redistricting possibly backfiring,0,0.001782741,1.4352868e-05,0.00039212886,0.0067933537
+phillies zack wheeler needs another surgery out rest season,1,0.6060368,0.076488875,0.0060790954,0.050371274
+tom brady says arch mannings struggles vs ohio state could blessing disguise,0,0.024047099,0.00019081136,0.00016806231,0.030654123
+tv anchor resigns after suspension over non partisan charlie kirk tribute,0,0.16611734,0.17720133,0.73314714,0.15131162
+best sunscreen skiing snowboarding,1,0.92706543,0.5209784,0.9864233,0.9820632
+court dates primaries trump faces competing calendars,0,0.50349885,0.9770322,0.94813925,0.9706005
+king charles stunning prince andrew exile may too little too late royals cling reputation expert,0,0.00036135982,6.0650577e-06,0.00013508472,0.0012051
+cotopaxi sale deal of the day,1,0.9998149,0.9999999,0.9991708,0.9986695
+california begin selling affordable state branded insulin beginning ye,1,0.80295366,0.8618498,0.9973563,0.9096095
+netanyahu announces investigation tragic mishap reports journalists killed gaza strike,0,0.031212296,0.0059360336,0.0008761449,0.024547903
+u s economy adds jobs in march unemployment rises slightly,1,0.9998348,0.9999989,0.9995586,0.99844944
+best skin care gifts,1,0.9921726,0.99748564,0.9931855,0.99775046
+bondi issues bold warning would be copycats after kirk zarutska murders,0,0.05768298,6.386602e-06,0.0005127503,0.06841321
+top gop lawmaker slams hochul billions spending on migrant crisis putting illegal immigrants first,0,0.00019806689,4.2647375e-06,0.00029268136,0.00095533946
+fox news politics bridge too far,0,0.005699921,0.00053200056,0.00073916855,0.007633911
+best fourth july sales,1,0.98129797,0.8205727,0.97715455,0.99623114
+jane goodall pioneer who discovered chimpanzees use tools dead during u s tour,0,0.14780813,0.14726812,0.49738684,0.056808908
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+trump posthumously awards charlie kirk presidential medal freedom photos,0,0.28420758,0.60972345,0.18255061,0.25348538
+schumer again blocks gop bid reopen government air traffic controllers go unpaid,0,0.011203664,0.00045041583,0.0360338,0.0063250004
+desantis is the only candidate who can actually unite the entire party campaign manager,1,0.86694646,0.68010485,0.92132,0.071967945
+pro life demonstrators brave dc snow march for life,0,0.11901953,0.045867715,0.027596451,0.4498435
+twins taj bradley makes wild revelation about studying habits before pitching,0,0.010201222,0.0006346424,0.00033441218,0.028505007
+putin offers citizenship foreigners fight russia against ukraine,0,0.15751745,0.29017678,0.3826342,0.65759426
+self proclaimed apostle claims jesus best friend arrested forced labor scheme,0,0.010101963,5.459115e-05,0.0007806134,0.02385075
+justin bieber releases new album swag surprise drop,1,0.9334603,0.98902124,0.8326524,0.8102227
+travis kelces dad shares details sons proposal taylor swift,0,0.120913096,0.38449216,0.7358034,0.7530759
+cocoa extract could slow aging process older adults promising new study finds,0,0.01790706,4.3983815e-05,0.00020155613,0.055265408
+senate not expected release text border security package this week,0,0.09983538,0.2680167,0.72563756,0.47566727
+georgia high school unveils million high school football stadium,1,0.8400616,0.5802855,0.102429606,0.5573355
+elton john in good health after falling at his home,1,0.9995403,0.99996567,0.9788625,0.9618276
+maher calls out kimmel not thanking him support amid suspension accuses kimmel liberal bias,0,0.0007086351,1.2143283e-07,0.00025701156,0.0002634015
+bidens incompetence could force another middle east war,0,0.079406366,0.037680343,0.07126097,0.11656105
+trading barbs from light hearted vicious mayoral candidates make final appeal new yorkers,0,0.032779314,1.5392166e-05,0.0003262382,0.004017789
+cbs news insiders brace bari weiss paramount ceo pushes deal worth up,0,0.031772673,1.4989192e-07,0.0010566858,0.11379867
+patriot pathetic rino maverick republican thomas massie trades america first label america only,0,0.0013032014,4.1965936e-06,0.00012024375,0.0055867825
+three police officers wounded one person killed in ohio shooting,1,0.9951983,0.9989029,0.99672794,0.9395858
+he knew how swim family rejects accident houston bayou death mystery deepens,0,0.09693678,0.000117091506,0.00032766798,0.020222634
+photos president donald trump makes surprise visit u s troops,1,0.98635614,0.99956983,0.99821717,0.556801
+johns hopkins dei boss wont face discipline comments condemned school brass,0,0.0158709,0.00047592487,0.011357788,0.18699574
+charlie kirk supporters petition starbucks memorialize him his go to drink order,0,0.16281287,0.4999934,0.031192398,0.04489962
+commanders jayden daniels suffers gruesome arm injury loss seahawks,0,0.05359878,0.021435045,0.010382738,0.15579496
+hurricane erin leaves rough seas swimmers dead search underway missi,1,0.9896231,0.88756853,0.99954164,0.9070564
+discovering moons color palette,0,0.45880145,0.98280233,0.8509827,0.49940908
+ex abc news reporter says disney corporate media failing american people trump coverage,0,0.001259789,3.893412e-05,0.00019344968,0.003973921
+flood risks continue batter texas extreme weather rattles much us,1,0.9189684,0.73493767,0.82853353,0.91188353
+trump threatens re examine government support elon musks companies tra,1,0.99303645,0.9960366,0.99945515,0.9694696
+black friday bestsellers,1,0.9945287,0.99943966,0.9540687,0.99693066
+everlane black friday sale,1,0.8520506,0.8312779,0.5795218,0.95827806
+former presidents and vice presidents introduced at trump s inauguration,1,0.9999926,0.9999999,0.9997991,0.99717987
+california dad faked infants kidnapping gets years life killing boy,1,0.87422615,0.7800167,0.32875448,0.2597856
+resurfaced social media post comes back haunt disgraced dem ag candidate delete your account,0,4.7734422e-05,4.998397e-07,0.0002434774,1.8929426e-05
+rep jasmine crockett refers young woman murdered ms illegal migrant random dead person,0,0.00013261396,7.986529e-06,0.00011842063,0.0009090231
+bears caleb williams shares powerful message painted finger nails before season opener vs vikings,0,0.0003704424,3.426645e-07,0.0001348776,0.0046483804
+parishioners killed after confronting gangs in haiti,1,0.99584514,0.9999863,0.99818355,0.94590384
+facebook weighs trump s return,1,0.9999974,1.0,0.99982786,0.99389714
+charlamagne tha god mocks democrats for trumps rise you called every republican before him a fascist,0,0.000101756865,9.2282695e-05,0.00020725888,0.000197356
+rnc chair michael whatley run north carolina senate seat,1,0.83702075,0.9103041,0.67497903,0.77468365
+palestinian detainees freed ruined gaza,1,0.97843176,0.9998853,0.90962607,0.98212564
+haitian police arrest former senator accused working gangs attack peac,1,0.91507894,0.75034165,0.9993445,0.33432406
+steve hilton slams democrats migrant allegedly rams fed vehicles warns rhetoric fueling dangerous conditions,0,0.0002905977,1.0014906e-05,0.0001320046,0.002208973
+weekend rundown september,1,0.9992525,1.0,0.9966209,0.923647
+five deaths reported amid bacterial infection outbreak major city,0,0.13514486,0.2761459,0.7881457,0.037787285
+attacking trump is like attacking a family member to gop primary voters scott walker says,1,0.968845,0.98903334,0.9824478,0.5660062
+california s mojave desert scorched by massive wildfire,1,0.9974286,0.99999726,0.9997503,0.9981437
+college students warn of privacy risks from smart glasses,1,0.94481874,0.9980269,0.87039244,0.8700732
+colorado driver walks away dangerous foot highway crash minor injuries miracle,0,0.03485078,0.010273145,0.0007059409,0.057703666
+kosovo residents gather remember people killed serb forces massacre,0,0.19517164,0.88109124,0.30471,0.15900166
+search begins for those missing from california flooding landslides,1,0.98185617,0.98916477,0.9946213,0.9622769
+taiwan revises super typhoon ragasa death toll remain missing,1,0.9874772,0.9646438,0.7179027,0.9037768
+applying for law school,0,0.5871919,0.99758387,0.9654687,0.9537705
+hurricane erin prompts tropical storm warning north carolina,1,0.9866383,0.9984097,0.9618688,0.9657765
+spurs victor wembanyama says cleared return blood clot,1,0.79217964,0.93420357,0.1264752,0.8766821
+father son gunned down blue city after jewelry store robbery thousands offered information,0,0.0048036235,0.00014856624,0.000385878,0.0011278634
+government report reveals most stressful jobs,0,0.2633977,0.28262964,0.7714772,0.6580097
+nicole scherzinger touts being christian hollywood faith gets bad rap,0,0.010516863,4.1051615e-05,0.0038631398,0.009649671
+what to shop labor day,1,0.94622487,0.58065224,0.9243583,0.98507565
+teen killed shark attack off australias coast officials say,0,0.4250549,0.83848464,0.35671255,0.45748326
+new york woman accused incapacitating men fentanyl laced drugs killi,1,0.81702846,0.9170752,0.997767,0.68979496
+mike johnson infuriated dems says party playing politics americans lives shutdown continues,0,0.00069295097,7.7667155e-06,0.000191198,0.00040872462
+jon stewart mocks human flat tire chuck schumer after shutdown press conference,0,0.013096842,0.00034138127,0.0006871403,0.05904704
+univision journalist defends trump interview caused liberal firestorm we offered fair platform,0,0.0037530775,0.0002530625,0.0001343238,0.0038974765
+i call it termination day ontario premier warns about implications of trump s tariff announcement,1,0.95461416,0.9971558,0.9997992,0.96545947
+biden ends state of the union tackling age criticism,1,0.82534456,0.46586135,0.7436204,0.622597
+new hampshire president results,1,0.97126657,0.9979867,0.99386096,0.9855935
+former rep george santos sentenced to more than seven years in prison,1,0.98239076,0.9355185,0.98499507,0.991764
+former nfl quarterback mark sanchez injured indiana,1,0.8533456,0.9876916,0.71811104,0.8749812
+singer gavin degraw surprises us soldiers rescue pets paws war initiative,0,0.025918161,0.007053765,0.005804238,0.052532624
+trump becomes president capping remarkable political comeback,1,0.84405386,0.010206583,0.7116598,0.62961656
+reported injured western australia wildfire,0,0.3500809,0.71807903,0.46457475,0.9729643
+fox news poll majorities support measures strengthen border security issue increases importance,0,7.4948366e-05,3.201152e-06,0.000119362856,6.237793e-05
+listen man leaves disturbing voicemail ice agents hope theyre doxxed,0,0.006297668,1.6986056e-05,0.0013076693,0.05224293
+floyd mayweather files lawsuit against las vegas car dealer over alleged fraud multimillion dollar deal,0,0.011953561,0.0023224512,0.005633389,0.002766672
+pandas set to leave national zoo and return to china after more than five decades,1,0.96197546,0.5525967,0.97470224,0.5396358
+police say report of active shooter at senate office was a bad call,1,0.99863356,0.9992092,0.99750876,0.99981743
+best wet cat food,1,0.92391455,0.8334264,0.9854468,0.99357057
+tennis legend serena williams makes hilarious admission her time gym,0,0.12858179,0.08225653,0.022052905,0.05333743
+mike tomlin says he could have handled contract question better than i did,0,0.09483241,0.17592707,0.19308075,0.05695223
+dr oz says trump has a plan to replace obamacare wouldn t extend covid era subsidies,1,0.99089855,0.9867872,0.99973613,0.86269337
+graduation,1,0.99182993,0.99987364,0.9393961,0.9135362
+stunning new video of paddleboarder s shark encounter,1,0.9996964,0.999998,0.9998104,0.998379
+julia roberts reveals fellow hollywood star scared intimidated meet,0,0.031048443,0.00026603948,0.02551441,0.09564526
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+dublin protests asylum seeker hotel,1,0.9771597,0.99907553,0.9715308,0.9644635
+israel strikes gaza nasser hospital journalists killed rescue workers,1,0.9715747,0.9890519,0.9643141,0.9396435
+josh hawley turns tables cnn reporter when asked trump white house renovation destroying history,0,0.0003266182,4.212283e-05,0.0001296501,0.0005972719
+meta ray ban glasses deal of the day,1,0.99942005,0.9999944,0.9992888,0.99884015
+white house dodges reporters question biden removing terrorist designation iran proxy group,0,0.00019742375,4.6073932e-05,0.000111189416,0.007828235
+the bad man part,1,0.998329,0.9995067,0.99694914,0.9877002
+historic texas wildfire burns more than million acres,1,0.9133778,0.9213487,0.9693535,0.8218168
+helicopter crash closes major sacramento highway sending multiple people local hospitals,0,0.18327904,0.14209959,0.006398147,0.16829255
+fbi alleges teenager involved in plot to kill trump,1,0.9994789,0.9999267,0.996986,0.998251
+fox news politics newsletter ammo engravings reveal kirk assassination motive,0,0.00020461009,8.621215e-08,0.00036938163,0.00020171897
+best january sales deals,1,0.92755234,0.95873815,0.9650473,0.99852353
+treasury sec bessent there are no guarantees that there won t be a recession,1,0.9990237,0.9999969,0.9997789,0.99892634
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+former roanoke womens swimmer rips abigail spanberger refusing commit protecting womens sports,0,0.0026430879,7.008656e-07,0.000120984085,0.00202293
+april trump hush money trial day,0,0.22199903,0.2106671,0.9350594,0.1374365
+best smart home ready devices thermostats lights smart plugs,1,0.86827284,0.62481326,0.93157464,0.8421075
+conflict libya september,1,0.8327614,0.5820058,0.7993933,0.7309362
+texas prosecutor dismisses seventeen indictments against austin police officers george floyd protests,0,0.0051981243,0.00085554674,0.005341398,0.0026578915
+blue city mayor rocked gunfire hits home says none us are immune from crime,0,0.104278356,0.007285007,0.00024877052,0.31435806
+jordan questions robert hur on why biden kept classified documents,1,0.88941824,0.7152386,0.80785793,0.8437232
+massachusetts woman charged threatening kill federal agents interfering immigration arrest,0,0.23174031,0.051667493,0.0063339677,0.1172952
+retired mom among killed premeditated north carolina waterfront restaurant massacre,0,0.16534813,0.06488783,0.06009232,0.008576812
+ohio uncovers over noncitizens appearing registered vote sends cases doj prosecution,0,0.0062990226,6.652619e-05,0.00034485187,0.002166332
+apple releases ios major security improvements new features iphone users,0,0.03554375,0.19475901,0.5138436,0.09659121
+midterm elections november democrats republicans vote,0,0.0507228,0.1887957,0.29541743,0.02799359
+best solar power banks,1,0.9393302,0.6048067,0.98714244,0.99267286
+jake tapper predicts gen z will lot more conservative thanks failures blm metoo,0,0.013392774,2.5494824e-06,0.0029359509,0.01865805
+the conjuring last rites review last rodeo last fumes,0,0.44315052,0.98191226,0.8721361,0.68196195
+joe burrow suffers toe injury backup jake browning leads bengals last second win vs jaguars,0,5.2088286e-05,1.684838e-06,0.00012066851,0.016723277
+university drops job posting after dei requirement exposed professor says i would not be hired today,0,0.0113735525,0.00010576287,0.0006620396,0.001561356
+meet press september,1,0.9831838,0.86264265,0.9913537,0.91473496
+new year pastor how get back church every sunday prayerful decision,0,0.04473966,0.036014974,0.010220278,0.013304851
+zelenskyy video cheered at pro ukraine rallies across europe live updates,0,0.26299447,0.5025644,0.92262006,0.5676945
+tennessee results,1,0.9893471,0.99584466,0.99640346,0.86779976
+migrants brave river search new route europe,1,0.89183223,0.8656305,0.95911396,0.38662288
+taylor swift trolled jo koy heidi klum falls will smith slap lead wildest award show fails ahead emmys,0,0.0016554018,0.006890907,0.00012382456,0.0025445
+blast hits us embassy turkey,1,0.85468614,0.99924904,0.94759023,0.82818
+michigan attorney general says investigating company promoting twin fl,1,0.98664725,0.9839489,0.99679404,0.9711925
+martin fletcher deal is a significant step but a limited one,1,0.99570316,0.97906727,0.9783238,0.9349395
+flash flooding prompts calls in louisville,1,0.9847638,0.98451024,0.9967037,0.9945016
+nypd arrest suspect queens serial stabbings injured,0,0.18032698,0.2403833,0.07830514,0.34555107
+four california family members found murdered year old neighbors arrested mystery case,0,0.06434461,0.0006370024,0.0004500199,0.012487601
+newly elected school board pennsylvania reclaims indigenous mascot rejects cancel culture,0,0.017883245,0.01153357,0.0022892233,0.010081384
+expert reveals headed monster crushing american college graduates as trump makes strikes on visas,0,0.012632072,0.0037581015,0.01013652,0.032564778
+weirdest deals october prime day,1,0.9722304,0.98238117,0.7369777,0.99026686
+and just like that plot hole hbo,1,0.9885872,0.9232982,0.8141014,0.9878905
+tacoma officers verdict reached manny ellis death case,0,0.19428955,0.53785455,0.5290657,0.6768695
+ex saints coach jim mora rips legendary kicker morten anderson epic rant after new orleans loss rams,0,0.00033552313,0.0001274929,0.000113406415,0.00058207393
+rory mcilroy hard criticize jon rahm liv move calls ryder cup team rule changes,0,0.005520577,3.0594704e-06,0.00030166085,0.110813014
+surfer killed hawaii encounter shark,0,0.36647773,0.880719,0.5969071,0.8129761
+meghan markle makes surprise acting cameo clevr coffee ad influencer,0,0.34295872,0.7516507,0.89022934,0.13291909
+investigators car missing california girl license plate swapped,1,0.72791755,0.24952047,0.40754673,0.67388284
+blackberrys woes,1,0.98629224,0.96180683,0.89737684,0.4956469
+growing economic toll of hamas attack and ongoing war in israel,1,0.999554,0.99957794,0.99839103,0.999209
+ex nba player pokes fun bucks star career record points goofiness after game ball scuffle,0,0.0027766174,0.0001288199,0.00012270559,0.005307868
+biden pledges support as california recovers from storms,1,0.98042655,0.9960615,0.9918464,0.88193595
+white house threatens no back pay for furloughed federal workers,1,0.9684479,0.98734415,0.9575267,0.92645323
+democrats want tighten rules weapons given foreign countries us supports wars israel,0,0.010114568,0.0022701316,0.0016534928,0.015947586
+dhs reveals extensive criminal history former des moines superintendent arrested us illegally,0,0.00045489962,3.621846e-05,0.00019462433,0.0004240157
+biden should have a lot of regrets on mishandling classified materials manchin says,1,0.7787421,0.8407341,0.8899047,0.56321895
+senate votes to advance gop funding bill allowing for vote to avoid shutdown,1,0.9855708,0.9849881,0.9651472,0.9558356
+ballpark cpr hero surprised with proposal while being honored,1,0.8658133,0.9969505,0.9752813,0.37396514
+roe v wade leaked draft opinion supreme court,0,0.59547263,0.3476888,0.60285467,0.43154004
+israels doha strike sent decisive message terror find no safe haven,0,0.16922759,0.062129986,0.009065124,0.14522614
+colorado us house district results,1,0.9641244,0.98370206,0.9925728,0.9862207
+diddy sentencing sean combs trial guilty verdict prison live updates,1,0.9760785,0.9798766,0.99890184,0.65770054
+officers look back how revived baby trapped under car the lords not done her,0,0.021670396,0.00508333,0.008323072,0.05206995
+target circle week july,1,0.8116825,0.7928921,0.9522025,0.7344057
+capsizing kills people congo second deadly boat accident week,1,0.82266074,0.7965045,0.41190556,0.53808427
+connecticut senate results,1,0.9679328,0.9908862,0.9948,0.90159
+peloton seat recall november,1,0.9966576,0.99997437,0.9630505,0.85498303
+giants cam skattebo suffers gruesome ankle injury vs eagles,0,0.028587852,0.003872929,0.012144905,0.08520073
+tyreek hill pay wages cameraman suspended touchdown celebration,0,0.0842927,0.045888025,0.43748927,0.5890256
+queen elizabeth ii funeral preparations lying in state westminster hall king charles iii buckingham palace reception,0,0.0018797636,0.0023891043,0.00052263646,0.002770648
+wicked good director jon m chu discusses importance identity films,1,0.9818574,0.9996984,0.9874164,0.6360003
+lapd tells officers keep peace called ice arrests confrontations,1,0.7391962,0.642932,0.60558194,0.31206608
+hillary clinton laments missed opportunities democrats election,0,0.27342474,0.77359533,0.623632,0.17482066
+first lizzo concert since lawsuit filed against her is canceled,1,0.89416784,0.97083414,0.88599706,0.728847
+italian chocolate giant ferrero buy kelloggs froot loops maker,1,0.9016555,0.8427706,0.8615039,0.5201248
+bidens top outside group hauls in over aid re election fight,0,0.021573015,0.05719873,0.0020858224,0.040874224
+flights resuming at heathrow after power outage snarled global air travel,1,0.9828766,0.99992216,0.9793642,0.6419786
+yankees ryan mcmahon flips over railing preserve rookie cam schlittlers historic gem knock out red sox,0,0.0027499225,6.221723e-05,0.00012885209,0.003716892
+mikaela shiffrin breaks all time women s alpine skiing world cup record,1,0.90135026,0.9972262,0.9997695,0.97080743
+hamas arab ceasefire proposal gaza israel war starvation,1,0.8396179,0.9866087,0.99004436,0.907438
+nicole kidman makes first public appearance keith urban divorce filing,0,0.17440797,0.019244382,0.21380392,0.11851763
+covid vaccine eligibility limit over health conditions cdc,1,0.92389715,0.621701,0.69931036,0.8183091
+how do we get our eye color a genetics expert reveals truth,0,0.031672813,0.016549869,0.95881945,0.0014244098
+gamestop shopping guide,1,0.96131504,0.89932525,0.8803229,0.92263234
+country music star chris young arrested assaulting officer resisting arrest disorderly conduct,0,0.018350476,0.0002664306,0.00043045697,0.0038283842
+billion of fake designer goods seized in new york city,1,0.99976224,0.9960259,0.99794096,0.9965894
+ninja swirl deal of the day,1,0.9998462,1.0,0.9994299,0.99944323
+russell wilson excited travis kelce taylor swift engagement fellow nfl player married music star,0,0.0006537333,0.0005247594,0.00012754604,0.012448839
+mandela s party contested south african municipal election,1,0.9997185,0.999979,0.999759,0.98827577
+louisiana house results,1,0.9783846,0.9998796,0.99499834,0.96453476
+apple trump pressure us investment,1,0.9344293,0.8165505,0.97659427,0.97827107
+turning point usa expands its merchandise collection items commemorating charlie kirk,0,0.0058246353,0.00047370393,0.030651424,0.0005659798
+massive explosion rocks iranian port hundreds injured,1,0.8849192,0.78692853,0.54118025,0.35278904
+afghanistan taliban leadership,0,0.32591027,0.7558639,0.63275486,0.56466323
+the view co host sara haines criticizes newsoms trump copycat social media approach,0,0.0006544895,2.8242218e-07,0.0010472912,0.0016482398
+disgraced congressman george santos discussions prosecutors possible plea deal,0,0.17706546,0.3957689,0.7021326,0.35168436
+family offices ramp deal making june bets biotech,1,0.9738689,0.9975485,0.994113,0.73128164
+bad bunny ice raids skips us tour,1,0.8983417,0.95133126,0.6970649,0.5517715
+nfl set to kick off season with new rules taking effect,1,0.89272755,0.49237886,0.67136353,0.980275
+trump s latest border actions are shutting down the asylum system as we know it,1,0.9995431,0.99999475,0.9997888,0.99173874
+attacks us churches have risen significantly since report finds,0,0.14449832,0.11474907,0.09287715,0.30607662
+ai backlash brewing clanker says growing frustrations emerging tech,1,0.87638426,0.72918344,0.6649773,0.36777583
+millennials gen zers fleeing blue states droves here top destinations,0,0.06117629,8.929057e-05,0.00079761154,0.025284361
+ex wapo columnist fired from outlet over social media posts amid charlie kirks assassination,0,0.00019077351,1.1468967e-06,0.00015066392,0.0015240737
+trump seeks omit undocumented immigrants census contrary constitution,1,0.9951255,0.989956,0.98429376,0.87791383
+bones discovered during latest manhunt travis decker who wanted daughters murders,0,0.045731086,0.0016914044,0.029541599,0.0013511786
+liberal post columnist calls harvard president resign take no joy saying this,0,0.0012020436,0.00045566214,0.00015117925,0.00517214
+federal workers brace missed paycheck shutdown enters week,0,0.31992638,0.54927534,0.97546524,0.8547818
+haley claims that she will beat biden all way down school board,0,0.039158277,0.0025757123,0.04595607,0.080372855
+dramatic video shows catastrophic ups plane disaster left least dead injured,0,0.13232017,0.038380604,0.0039664954,0.2700755
+los angeles dodgers celebrate repeat world series titles with parade,1,0.8683726,0.888902,0.99147755,0.94107026
+new hampshire voters frustrated biden dnc skipping state wont give us time day,0,0.0004397645,1.1119837e-05,0.00014101103,0.016758628
+cuba starts freeing prisoners after u s lifts terror designation,1,0.99936765,0.9999393,0.9995278,0.6262329
+senator ernst signals openness on hegseth s nomination,1,0.99725646,0.99999964,0.99981004,0.9986563
+elemis cleansing balm deal of the day,1,0.99984777,0.99999905,0.99940205,0.99659604
+jelly rolls wife slams trolls criticized trashing country music scene,0,0.01924039,0.00012204697,0.012871476,0.011770918
+north carolina school teachers ordered pay back bonuses accidentally received,0,0.072054684,0.021532295,0.07827201,0.35189474
+best board games couples gifts,1,0.88447875,0.87401545,0.93536264,0.9862511
+inmate says he didnt slash kristin smart killer three years after murdering i strangler,0,0.0047704657,1.5521828e-06,0.00015159686,0.010863989
+cent mocks longtime rival sean diddy combs after sentencing ill take his gigs,0,0.0135113755,0.0014856934,0.00029818495,0.025934814
+best portable power station,1,0.97016966,0.97539014,0.9919451,0.9872816
+we need to end vilification of the other after charlie kirk shooting house democrat,1,0.8211446,0.95754933,0.97326976,0.9197193
+boston mayor responds trumps threats pull world cup games out city amid safety concerns,0,0.0057017105,2.2514332e-05,0.0001311438,0.0035590236
+demonstrators nationwide peacefully take to the streets to protest the police beating of tyre nichols,1,0.94588566,0.9996031,0.98946977,0.8636762
+european leaders gather discuss security ukraine war drone incidents,1,0.9082862,0.9028072,0.3781164,0.77599514
+google products sale amazon best buy,1,0.9716902,0.8867846,0.9020807,0.95809704
+trump russia has less than two weeks to end war,1,0.99957865,0.99440295,0.99045753,0.96522284
+j b pritzker says he lives rent free trumps head defends chicagos crime statistics,0,0.0014236504,0.00024312783,0.0006258276,0.009882934
+multiple fatalities confirmed after record tennessee flooding,1,0.94102454,0.9946449,0.95751053,0.6986025
+gop senators back russ voughts hardball shutdown strategy standoff intensifies,0,0.16340083,0.043737613,0.0077888523,0.10279691
+ai benefit students parents done right,0,0.031643253,0.09908931,0.022483747,0.37451982
+fox news sports huddle newsletter blaire fleming rebuts allegations europe celebrates ryder cup triumph,0,0.0005399552,2.2525102e-09,0.00012335787,3.2444818e-06
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+john fetterman sides gop senate vote end government shutdown says democrats crossed line,0,0.010951,0.0051675206,0.00015966859,0.022267487
+italian prosecutor acknowledges oversight stalking threat pregnant woman later murdered,0,0.14003436,0.06212069,0.037328325,0.045280844
+jack burke jr time major champion golfer oldest living masters winner dead at,0,0.0045885635,0.013422216,0.011066784,0.016479835
+president elect trump tours washington,1,0.9495108,0.92359793,0.8038973,0.90988636
+al best blue jays clinch postseason birth win royals,1,0.77562153,0.11983345,0.09450284,0.91567934
+schiff trump s proposed january pardons would send a terrible message about our democracy,1,0.9568312,0.9999465,0.9998128,0.42641082
+new notable may,1,0.9996623,1.0,0.9988864,0.9821752
+german soccer legend franz beckenbauer dead,0,0.1721426,0.23240328,0.07561416,0.14163052
+trump stops bidens euro style solution flight delays paves way lower fares,0,0.098596215,0.0021304272,0.0014114428,0.14757282
+gold stolen paris museum heist,1,0.9860962,0.9928389,0.93008226,0.9624207
+nfl week scores broncos give eagles first loss season,0,0.012179231,0.015405577,0.116746634,0.14785212
+chinas shenzhou return mission delayed due space debris impact,1,0.9559106,0.97513026,0.63574123,0.80709463
+families of american hostages now held in gaza speak out,1,0.999193,0.999818,0.99898463,0.99746776
+conservative mom sued calling dei teacher woke celebrates defamation case tossed,0,0.009266988,0.00014548156,0.00011385597,0.0014089582
+eid al fitr celebrated across globe,1,0.98909074,0.99931777,0.9981304,0.8374343
+federal reserve interest rates decision,1,0.99778986,0.99991035,0.99446726,0.99214864
+cockpit mishap may have caused plane to plunge,1,0.9912354,0.98659307,0.99797267,0.93575203
+antisemitism exposed hate soars on campus tennis legend weighs in on viral video,0,0.03168397,0.13633563,0.030914009,0.026652697
+arkansas sheriffs deputy fatally shoots man attempted traffic stop prompting investigation,0,0.019881736,0.01730093,0.00034576573,0.021636587
+playboy model hayley hasselhoff says wasnt glamorizing obesity history making curvy cover,0,0.028355725,0.004269497,0.00039528043,0.01930921
+fox news politics newsletter russia us complex relationship continues,0,0.0008678743,8.1748265e-05,0.00038433736,0.0010828051
+north carolina us house district results,1,0.9792809,0.9989557,0.989096,0.9966748
+florida surgeon general defends unprecedented plan dismantle school vaccine mandates,0,0.12733069,0.5842361,0.29232207,0.039758224
+tornadoes midwest south dead,0,0.28038672,0.41543853,0.41153443,0.74432856
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+call wild winner startled nobel news grizzly territory,1,0.90894926,0.9677383,0.9432541,0.81034726
+newsom says he saw nothing suggest biden couldnt serve through nbc interview,0,0.011899302,0.0011636562,0.0018957586,0.12449517
+robot attacked tesla engineer at texas factory,0,0.56148964,0.9379912,0.9504963,0.92306966
+proposed gop spending cuts a shell game says house top budget committee dem,1,0.47254503,0.007860968,0.95330876,0.32522163
+zac efron credits matthew perry pushing chapter career,0,0.18211767,0.86577034,0.2808353,0.16527739
+surge rare jellyfish sightings across multiple beaches stumps experts,0,0.0794857,0.11349854,0.0022192546,0.021933299
+former jan prosecutor doj employees sue trump administration firing,1,0.9761761,0.859066,0.8359047,0.97857374
+new jersey us house district results,1,0.9941882,0.99983895,0.9898769,0.99201816
+anthony hopkins refuses live resentment relationship estranged daughter life painful,0,0.026742082,0.12171928,0.0013240566,0.01492092
+republican who defied trump over election results launches battleground state governor bid,0,0.035078812,0.000112291375,0.0009408771,0.002328407
+source former wh chief of staff testifies biden s memory declined in office,1,0.99254614,0.9996711,0.99981254,0.99902797
+jabra elite bluetooth wireless earbuds,1,0.9006206,0.9149144,0.92354745,0.8253188
+mother rams kyren williams fends off eager giants fan sons touchdown ball,0,0.00015107305,1.106597e-06,0.0001387938,0.07365958
+supreme courts emergency docket delivers trump string wins final tests loom,0,0.13095532,0.029837348,0.018629236,0.288539
+gop lawmaker spars msnbc host over impeachment inquiry know democrat operative,0,0.0016474662,1.131077e-05,0.0003308437,0.0044656107
+eric trump finishes testimony in new york civil fraud trial,1,0.9989992,0.797011,0.99439573,0.97901493
+uk palestine state israel ceasefire gaza unga keir starmer,1,0.880382,0.99137324,0.99512535,0.8411494
+woman fatally shot outside petsmart after dispute over not saying thank you officials,0,0.13625532,0.7343684,0.69264024,0.0010165811
+new spotify timberland ceremonia,1,0.9538641,0.5072935,0.95347214,0.9747933
+hit run driver refuses apologize after victims family fought tougher sentence killer,0,0.025881229,9.521359e-05,0.00017849122,0.0035063678
+army gynecologist accused of secretly filming patients at fort hood,1,0.99450135,0.9992681,0.9944938,0.97020197
+house senate lawmakers demand supreme court block white house eco actions set record straight,0,0.006029643,0.00035495555,0.00013166315,0.0463156
+sunny hostin doubts marjorie taylor greene has really changed after friendly appearance the view,0,0.0023602513,3.7502875e-07,0.00018169163,0.007784955
+no more good samaritans former cia officer weighs many people play spectator bad situations,0,0.018206898,0.0005390271,0.0009854148,0.050874338
+trump uk state visit royal windsor king charles,1,0.94340646,0.99470276,0.8967432,0.745957
+us soldiers city streets makes people less safe says democratic candidate,0,0.20006688,0.17782298,0.2604245,0.61779654
+living poverty,1,0.97707886,0.99999964,0.94892853,0.501087
+formula one fans file lawsuit against las vegas grand prix,1,0.7181901,0.21395794,0.88698936,0.91043234
+sean hannity donald trump vowing fight back obliterate deep state,0,0.008491054,5.546988e-05,0.0006197684,0.023618007
+team israel gymnastics security cleared athletes enter indonesia ban safety,0,0.30967498,0.69623375,0.62542397,0.4201939
+cats,1,0.9914893,1.0,0.92717844,0.9166803
+sen vance letter biden admin accuses wapo writer encouraging open rebellion against us,0,0.000334248,2.0750633e-06,0.00029367424,0.007124538
+south carolina republican nancy mace endorses trump over haley new hampshire primary,0,0.008167613,0.0002069453,0.00051637535,0.021023815
+markets,1,0.99991226,1.0,0.8699944,0.99209905
+senate narrowly passes massive trump agenda bill,1,0.98585826,0.99655825,0.8495847,0.9618356
+hundreds step out to cut their hair for charity during the great cut,1,0.9976307,0.9998578,0.9991229,0.9952378
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+new clashes over trump s crackdown on illegal immigration,1,0.9998994,1.0,0.9998092,0.99292797
+creed actor jonathan majors convicted assaulting former girlfriend,0,0.19448906,0.9539909,0.5540776,0.6463719
+martin luther king jr day reminder importance understanding people,0,0.069714405,0.7645896,0.08660208,0.03929366
+biden calls russia prisoner swap deal that freed wsj s gershkovich whelan a feat of diplomacy,0,0.61216915,0.941284,0.98882395,0.98863333
+house republicans release bill to keep government open through nov,1,0.99532264,0.85806185,0.87638706,0.9136681
+ring battery doorbell deal of the day,1,0.9981483,0.99999154,0.99881387,0.9968154
+athletics nick kurtz becomes first major league rookie hit homers ga,1,0.5255114,0.00032043725,0.9370302,0.81600624
+pierce brosnan mark wahlberg candace cameron bure holiday plans,0,0.0030316345,0.00017919227,0.002514711,0.070955284
+kimmel staffer reveals cant imagine scenario which show returns slams maga,0,0.022913031,7.085239e-05,0.003002327,0.057598155
+biden war room blog for cnn presidential debate,0,0.1060202,0.3230473,0.14417419,0.10965086
+florida county battered hurricanes spends beach restoration,1,0.81709266,0.67997456,0.1523506,0.6761741
+prince william kate middleton enforce zero tolerance approach prince andrews scandals experts,0,0.0008054801,1.9574081e-05,0.00011858064,0.00031164364
+ny ag letitia james speaks after pleading not guilty to bank fraud charges,1,0.8791725,0.6886117,0.9330191,0.7297522
+looking back columbia shuttle tragedy,1,0.9004484,0.82270706,0.97650665,0.33154085
+presidents day mattress,1,0.8467339,0.44152424,0.5206173,0.73675174
+un climate summit serving gourmet burgers bbq calls americans stop eating meat,0,0.0034421268,2.3255818e-05,0.00027557558,0.064556055
+cmt awards,0,0.41018513,0.04818801,0.11364077,0.5224511
+thune slams schumers kingmaker politics refuses kiss ring shutdown talks,0,0.01834864,2.8443057e-05,0.0008312082,0.06343179
+melodee buzzards mother arrested charge unrelated missing persons investigation,0,0.15387188,0.04215926,0.22930032,0.3837072
+indiana us house district results,1,0.95787495,0.9999367,0.9886657,0.9897204
+polanco hits winning single inning mariners beat tigers advance a,1,0.86086273,0.5129835,0.9839999,0.9200642
+suspects charged torture murder hmong american comedian activist colombia,0,0.3493056,0.98334277,0.8537342,0.0640008
+los angeles county da gascon running re election amid concerns crime rather than reform,0,0.0006871324,0.0012684411,0.0006782716,0.038453277
+best training workout shoes,1,0.87740284,0.8764376,0.97569066,0.96240103
+sherrill pulls out all stops obama endorsement star studded new jersey campaign push race tightens,0,0.005720925,4.26543e-05,0.00013726795,0.0031581335
+dateline missing america podcast covers disappearance tiffany rei,1,0.9970873,1.0,0.9997291,0.997755
+fox news channel present special live coverage nations first state primary new hampshire,0,0.0013187878,4.251752e-05,0.00017475217,0.0005580593
+month space pictures cassinis finale astronaut returns,1,0.99341196,0.99920243,0.9743337,0.98776627
+dateline sunday preview the perfect man,1,0.99994075,1.0,0.99949574,0.99642795
+pope francis will not buried vatican prepared grave basilica st mary major,0,0.16478054,0.50973755,0.38643616,0.3267786
+federalists mollie hemingway first amendment lawsuit against state department,0,0.047658734,0.0027003132,0.03251976,0.23517236
+chip roy skipping gop border visit republicans need put shut up,0,0.025795808,1.3479014e-05,0.0010464116,0.049357247
+cope hospice care,0,0.18644534,0.13460918,0.894171,0.74600947
+man accused aiming sprinklers students disabilities waiting bus,1,0.9712215,0.7166113,0.9471919,0.84457165
+canyon fire forces evacuations outside of los angeles,1,0.995948,0.9995896,0.9922746,0.9656591
+just give trump a little time republican senator reacts to federal spending freeze confusion,1,0.80222034,0.6780684,0.9575112,0.58688754
+cancer is on the rise in younger adults,1,0.9999629,0.99999845,0.9972915,0.99986005
+super typhoon fung wong threatens philippines kalmaegi killed,1,0.9996555,0.99999833,0.97682136,0.95355064
+tennessee house results,1,0.992462,0.9804555,0.9948265,0.9728678
+pope francis released from hospital after week stay,1,0.9677573,0.8951516,0.9411532,0.76949865
+another delta air lines customer erupts departure gate police action plane delay,0,0.08397998,0.12966481,0.01640695,0.06886475
+days lives actor bill hayes dead,0,0.2211615,0.49512318,0.11401257,0.18035239
+cnns sara sidner reveals stage breast cancer diagnosis emotional message viewers,0,0.026970677,0.00015917259,0.00042773882,0.014247698
+landslide kills over people levels entire village sudans central darfur,0,0.13271402,0.26847702,0.07395874,0.1988764
+russia ukraine war trump backtracks attack moscow zelenskyy putin,1,0.90602475,0.9579614,0.9564883,0.56656504
+multiple fatalities reported in shooting at florida dollar general store,1,0.9918057,0.99983144,0.99593925,0.97699964
+trump us trying get bagram airbase back from taliban afghanistan,0,0.28823936,0.38220134,0.10955135,0.29864365
+dead thousands displaced floods sweep kenya,0,0.12594977,0.39248037,0.75258523,0.66281486
+new notable fiture wild one,1,0.9834554,0.9999962,0.9959912,0.9549667
+haiti struggles recover,1,0.95738494,0.9956642,0.994551,0.87376547
+foster poultry farms recalls nearly million pounds chicken corn dogs,1,0.8234628,0.94757324,0.6250643,0.355504
+i ll do it for them house democrat says she ll hold town halls when gop colleagues won t,1,0.9995987,0.9999989,0.9996518,0.9897141
+supercomputer chip going space could change life earth,0,0.17935,0.8118392,0.9222279,0.4345657
+bbc forced correct report claiming gazan woman died from malnutrition,0,0.11382839,0.04555811,0.062597916,0.17017573
+rural hospitals brace painful choices trumps medicaid obamacare cuts,1,0.85030204,0.5367947,0.8781321,0.9511146
+man found dead salt lake city international airport climbing plane engine,0,0.15829246,0.15608332,0.6155663,0.6926661
+matthew mcconaughey wife camila poke fun actors naked bongo arrest,0,0.017265707,0.0075932583,0.0034754085,0.17172332
+amazon prime day deals,1,0.97002214,0.9789505,0.67541593,0.9871143
+colorado judges decision remove trump ballot hot garbage former prosecutor,0,0.03230668,0.009387756,0.14408448,0.06435285
+schools struggling to hire teaching staff as return to class approaches,1,0.98917085,0.9939254,0.989176,0.8742132
+georgia deputy killed line duty fatal crash chase,0,0.22355527,0.34687647,0.12595643,0.35602838
+hong kong media mogul jimmy lai pleads not guilty sedition collusion charges,0,0.20534098,0.091443926,0.30704546,0.56815386
+caped crusader florida man batman pajamas helps catch burglary suspect,1,0.79196864,0.20832035,0.22520222,0.10715836
+trump admin cracks down truckers licenses foreign drivers after deadly florida crash,0,0.0033955455,0.002149308,0.0024157555,0.0021898798
+sen tuberville quips there will be no immigration bill days before congress reconvenes,0,0.082214266,0.0047803377,0.7534309,0.22819513
+best body lotions,1,0.97470844,0.99997663,0.9914854,0.9961183
+eric menendez hospitalized weeks before parole hearing,1,0.6756537,0.08323083,0.64954036,0.75935477
+best seed starting trays,1,0.98128605,0.934438,0.9921604,0.9835293
+social media erupts harvard president claudine gay resigns fired weeks ago,0,0.025528172,0.0051657287,0.015376426,0.4324376
+laura dei industrial complex destroy institution where its allowed operate,0,0.02925592,0.0058346563,0.008779574,0.0023480868
+brian laundrie gabby petito fiance search desantis,0,0.064147666,0.024798846,0.052570555,0.020552378
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+self care insights holidays that may help you heal happier enjoy yourself,0,0.073869415,0.17074516,0.044789348,0.026309244
+marjorie taylor greene heads new hampshire support trump live free die,0,0.11227117,0.03022058,0.24017523,0.2148661
+please hurry audio captures panic confusion amid fort worth hotel explosion injured,0,0.08098931,0.003362968,0.0032509132,0.003648874
+arkansas man sentenced life parole mass shooting grocery store,1,0.84024805,0.53378713,0.21712297,0.6878618
+louisiana ending inshore shrimp season monday some exceptions states east,0,0.08177749,0.25527132,0.82313603,0.12886892
+atlanta airport mass shooting prevented,1,0.9250474,0.4560478,0.37018552,0.9031044
+fox news voter poll california voters ok congressional redistricting plan,0,0.069969594,0.00863289,0.001283088,0.002643762
+cyber monday travel deals,1,0.9751594,0.99590117,0.963568,0.98240614
+nevada wins us little league world series title face chinese taipei championship,0,0.08116246,0.26260653,0.006406944,0.06675775
+sen dick durbin says overwhelmed pope leo defended abortion related cr,1,0.7439573,0.3833367,0.99947745,0.90800834
+sailor survives days adrift in caribbean sea living off ketchup,1,0.8883429,0.8536552,0.98635733,0.94640595
+apple airpods cyber monday deals,1,0.95966023,0.96781474,0.9846021,0.99746776
+florida woman charged dui crashing restaurant dentist office police,0,0.04095251,0.14153846,0.01970668,0.071259886
+morning glory senator chuck schumers epic face plant,0,0.05207374,0.00012384866,0.0007084892,0.027340345
+desantis blasts haley trump biden new hampshire town hall one week gop primary,0,0.0060747694,0.0007754206,0.00019134262,0.020783106
+florida man given three weeks to move boat off of beach,1,0.93024457,0.9903059,0.9766707,0.8546744
+dna evidence links dead man killings girls texas yogurt shop mu,1,0.8188063,0.9845404,0.99950147,0.925359
+nothing compassionate about providing so called gender affirming care,0,0.4622754,0.99850607,0.9777076,0.84331197
+barbara walters legacy as a trailblazing journalist,1,0.9977865,0.9911891,0.9775834,0.9940335
+country star alan jackson plans one final bow nashville after health issues force retirement,0,0.026225688,0.00325142,0.0001421033,0.00523482
+waabi volvo unveil next gen self driving truck,0,0.2698694,0.9607773,0.045816176,0.32638878
+mexicos yucatan tourist train sinks pilings relic filled limestone caves activists show,0,0.013392673,0.0021039613,0.00030558687,0.017897168
+alabama governor backs withholding video officer fatally shooting blac,1,0.9454746,0.9540254,0.9989104,0.6966873
+shanna moakler shows off hot romance soap star boyfriend bahamas vacation,0,0.0032255922,6.1988123e-07,0.00017895407,0.0029194925
+political violence surges across america lawmakers face growing threats home,0,0.11839688,0.092677556,0.21349391,0.1931963
+bernie sanders opposes squad rejects permanent cease fire between israel hamas,0,0.122461475,0.0072010728,0.082496084,0.10596399
+progressive dem who defunded austin police ripped for requesting police patrol at home height of hypocrisy,0,0.0010570432,0.00537744,0.0002959097,0.0042311978
+missouri police officer killed line duty while serving warrant suspect found dead officials,0,0.005311782,0.005665219,0.00020625621,0.0008577033
+eric montross former college basketball star first round nba pick dead,0,0.011607292,0.00048156982,0.04812677,0.008511537
+hunter bidens attorney claims indictments would not have been brought he not related president,0,0.004214247,4.1522824e-05,0.00018032917,0.019030936
+defense secretary austins bizarre behavior demands answers biden,0,0.013172434,0.0147819575,0.029190155,0.12675735
+storm chaser describes flying into eye of hurricane melissa,1,0.9993247,0.99984515,0.99897313,0.9986755
+suspect remains hospitalized after fatal fsu shooting,1,0.97110975,0.97890776,0.97528183,0.77284455
+fbi kash patel new zealand illegal printed guns gift,1,0.84693676,0.63117635,0.5490271,0.44527584
+new notable allbirds tribit ruggable,1,0.99821645,1.0,0.99713266,0.9815294
+billie razors,1,0.89254117,0.9929853,0.76681894,0.8670924
+passengers hospitalized after jetblue flight dramatically drops,1,0.9485117,0.7996228,0.9899346,0.78877
+early apple deals october prime day,1,0.9902082,0.99629265,0.9819573,0.9963727
+man took videos home floated away alaskas storms,1,0.9575601,0.60533875,0.95396376,0.93368447
+cory booker and fbi director patel get into heated exchange over trump policies,1,0.83880055,0.9880276,0.98637784,0.55222857
+signaling strike houthis strengthened coalition cost surprise experts say,0,0.23433422,0.39990067,0.38116524,0.14477104
+julianne hough holds family extra tight sister law underwent emergency brain surgery,0,0.042264167,0.0036620244,0.00020856167,0.061985586
+shutdown affects wic program moms kids,1,0.8920159,0.83390653,0.81283987,0.71400636
+georgia tween spina bifida meets adopted sea turtle matching disability felt connection,0,0.10042035,0.0016142236,0.0002850523,0.012317141
+disturbing video shows shocking moment california man pushing baby stroller sucker punched random attack,0,0.002067174,1.949868e-06,0.00011652589,0.00073012296
+sources u s preparing options for potential venezuela strikes,1,0.99413836,0.99968624,0.9994917,0.9942316
+cubs matt shaw defends missing game for charlie kirks memorial,1,0.829323,0.8978834,0.030120006,0.82553536
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+reading rainbow reboot viral librarian mychal threets host,1,0.95918864,0.9327494,0.7998481,0.7968916
+navy seals missing off coast somalia chasing iran made weapons bound yemen official says,0,0.0037681013,0.00013445847,0.00013112841,0.0028552003
+tony romos awkward noises during nfl broadcast draws criticism,0,0.077195376,0.00038699846,0.022598483,0.077516444
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+march for israel takes place in washington d c to push for release of hostages,1,0.9993259,0.9959473,0.99729913,0.9993777
+hero who disarmed monterey park gunman describes decision to act,1,0.99714154,0.999645,0.99863786,0.9181615
+osama bin ladens hiding place,1,0.83897626,0.6247625,0.9118541,0.7089865
+seattle homeowner fires back would be burglars string neighborhood robberies,0,0.054813776,0.00076690794,0.0019265275,0.14242436
+chinese national overstayed visa learns fate exporting weapons north korea,0,0.11391322,0.039369904,0.06567204,0.22368774
+mit rejects trump agenda funding benefits,1,0.9871264,0.9999516,0.9484625,0.9834939
+kazakhstan joining abraham accords us official confirms,0,0.055221535,0.060672786,0.3375608,0.34717298
+dead abducted somali al qaeda affiliates attack un helicopter,0,0.11808818,0.5500891,0.33928058,0.681731
+virginia family receives million suing jail inmate died suicide,0,0.19469765,0.38234377,0.15543626,0.24230194
+colorado us house district results,1,0.9641244,0.98370206,0.9925728,0.9862207
+mounting measles cases drive concerns in schools as hundreds quarantine,1,0.9937564,0.99857104,0.99847966,0.95987403
+new jersey police union makes red shift trump backed gubernatorial candidate jack ciattarelli endorsement,0,0.00073447695,5.5209425e-06,0.00011873452,0.0034611828
+kosovars charged migrant smuggling operation serbia officials say,0,0.10309282,0.28372142,0.86495155,0.41384828
+sen chris van hollen tells democrats to stand up for the constitution over deportation case,1,0.9283753,0.9238557,0.9112875,0.8047207
+rare look inside syria s isis prisons,1,0.9999982,1.0,0.99977726,0.99151504
+what happened in vegas part,1,0.998422,0.9959376,0.99835134,0.98065495
+serena williams husband confronts stephen smith first take over super bowl marriage comments,0,0.0024474696,0.0005605809,0.0001784844,0.0039070626
+david marcus now time nuke filibuster,0,0.08978071,0.08199675,0.0021240653,0.14421695
+cowboys legend michael irvin reveals details cocaine arrest,0,0.017166601,0.0017973806,0.058016878,0.060494624
+measles students quarantined south carolina minnesota,1,0.966413,0.9114072,0.9416278,0.9600881
+jeopardy host ken jennings caught off guard mayim bialik announced departure game show,0,0.00082467345,9.898522e-06,0.00012846685,0.00032443804
+dan quinn commanders nfl bloody nose,1,0.6951088,0.9616807,0.5967327,0.7008359
+nbcs morgan chesky kerrville native host reddit ama texas floods,1,0.81082207,0.5934946,0.3784385,0.5268688
+dodgers teoscar hernandez abandons team hotel milwaukee due wifes fear alleged paranormal activity,0,0.009036722,0.0048754937,0.00012179282,0.022323387
+pete davidson confessions stalker celebrity crush being high aretha franklins funeral,0,0.0152998455,0.0043512024,0.00030617946,0.004428279
+comer unleashes biden demands doj probe autopen use scathing new report,0,0.0013331757,4.8682818e-05,0.0035481467,0.00026948197
+u s adds jobs in june,1,0.9999987,1.0,0.9995347,0.999141
+bills ed oliver calls remarks leaker coward team shows support sean mcdermott,0,0.026143434,0.00077485474,0.00015553531,0.10603662
+week pictures juneteeenth celebrations concert plants,1,0.9874578,0.97481763,0.9943592,0.9938232
+yonkers school fires basketball coach kicks player off team antisemitic incident during game,0,0.00010061993,2.4727246e-05,0.00028774183,0.0032256658
+scooter company fleeces americans out of millions,1,0.9929046,0.467738,0.99467754,0.92816645
+angry commuters confront pro palestinian protesters blocking l a freeway rush hour,0,0.24049626,0.6063834,0.838955,0.08777882
+almost play kitchens recalled death toddler was strangled hook,1,0.9962831,0.99962044,0.99799216,0.8903972
+oklahoma results,1,0.9772957,0.99985516,0.997551,0.9116235
+man trapped days san diego cliffside crevasse dramatically rescued,0,0.13093302,0.13277268,0.1102451,0.80085105
+university of idaho student speaks with dateline about murder investigation,1,0.9996648,1.0,0.9995485,0.99851674
+shohei ohtanis record breaking contract features one more quirk regarding front office,0,0.0014541681,4.9036453e-06,0.0002744968,0.005464209
+thunes suitcase nuke filibusters latest blast injury,0,0.17500964,0.5642561,0.5638844,0.90382415
+gop rep gears up potential rematch against progressive darling bid succeed mcconnell,0,0.0061954027,4.191754e-06,0.0015662175,0.003953747
+constance wu disappointed new leading man broadway hit maybe happy end,1,0.8472656,0.65894175,0.9388119,0.2653285
+olympic moments emotional victories devastating defeats,1,0.8483615,0.8674271,0.55351627,0.63044536
+top dog toys,1,0.680268,0.106323764,0.17005323,0.32332388
+cleveland guardians pitcher luis ortiz removed team ongoing probe,1,0.7924023,0.9066275,0.8271257,0.6399535
+inside mission to air drop desperately needed aid into gaza,1,0.9946643,0.99804115,0.9931852,0.99235123
+high school s media literacy program teaches students to discern fact from fiction in news,1,0.9746525,0.9992348,0.9997464,0.9577648
+iranian media report least killed injured explosions near grave general qassem soleimani,0,0.06449756,0.014318755,0.0009333645,0.08890291
+early polls shutdown politics desk,1,0.9993963,0.99999976,0.9990227,0.9982816
+brad pitt american actor,0,0.2627183,0.15853511,0.53041697,0.5521558
+marilyn monroes iconic subway grate photo has surprising wwii roots hidden history,0,0.017431358,7.5582546e-05,0.00013873835,0.0010600606
+us judge says trump unlawfully axed more than billion harvard funds,0,0.09547283,0.08543004,0.023277067,0.043501336
+apple watch cyber monday deals,1,0.9696084,0.9265814,0.99347526,0.99358785
+nikki haley campaign thousands luxury hotels despite claims run tight ship,0,0.043129187,0.00069183053,0.0005064184,0.14424288
+new notable yeti airthings soma,1,0.993522,0.9999988,0.9993273,0.9856861
+trumps latest executive order draws rare pushback from conservatives more top headlines,0,0.00019636417,1.1389927e-07,0.00015294163,0.00021677355
+charges dropped doctor accused destroying covid vaccines,1,0.88314086,0.7545495,0.93056613,0.96168697
+john candy believed he living borrowed time before sudden death son,0,0.06498724,0.0180284,0.0007934808,0.034621876
+horrifying reason christmas lights bethlehem places,0,0.15215169,0.15107721,0.2854875,0.42004344
+remembering mary yoder,1,0.9944635,0.99999857,0.9990891,0.9334989
+california senate results,1,0.9969312,0.97364306,0.9971246,0.9664591
+manhunt nyc suspect killing elderly couple,1,0.66842437,0.4790995,0.1369724,0.44123602
+hand soap recall,1,0.9637906,0.99978596,0.9796225,0.9686368
+minnesota us house district results,1,0.95961744,0.9995484,0.990312,0.9904355
+georgia senate republicans consider special panel investigate fani willis misconduct allegations,0,0.0873181,0.11760457,0.0023527942,0.10657678
+grizzlies ja morant yells he kept receipts return game ban gun antics,0,0.0014892706,1.3760758e-05,0.00013621182,0.086480714
+fbi fires agents dismantles corruption squad after probe unveils monitoring gop senators patel says,0,0.0028552385,0.0006384115,0.00051476003,0.0066669956
+view audience member boos john fetterman being announced guest,0,0.04949527,0.00083797186,0.001347432,0.19071892
+democratic ads highlight elon musk s role within the trump administration,1,0.99970835,0.9984976,0.9998242,0.9973437
+washingtons michael penix jr finishing collegiate career national title amazing,0,0.012035406,0.0008280583,0.0015078742,0.02128406
+hegseth waves off reports of public intoxication as anonymous smears,1,0.9258193,0.9511366,0.9697824,0.7684655
+real gdp increased in fourth quarter of,1,0.9998192,0.9999987,0.9985197,0.9997421
+former republican governors air concerns trump national guard,1,0.767908,0.6531992,0.47008893,0.8810127
+california senate results,1,0.9969312,0.97364306,0.9971246,0.9664591
+longtime trump advisor depart white house months end,0,0.17053184,0.744043,0.22207697,0.37949735
+south and midwest brace for more historic rains flooding,1,0.9992656,0.99991596,0.9965469,0.9992937
+the view co hosts worry pete hegseth fat shaming military,0,0.12818448,0.30861574,0.0006806082,0.5775375
+suspect allegedly used couple s gun in killing of american idol executive police say,1,0.99686974,0.99766314,0.99773127,0.990637
+ron howard told happy days producers leave show changed name fonzies happy days,0,0.016760593,0.000105823594,0.00036251714,0.077418454
+new movement within bipartisan senate group could end government shutdown,1,0.8880873,0.641463,0.8148597,0.39927942
+solyndra scandal,1,0.9784525,0.86190873,0.9226106,0.71575147
+black friday video game sales,1,0.99495643,0.7133378,0.94374543,0.988993
+this is moving at warp speed scott bessent defends east wing demolition,1,0.7476549,0.8586847,0.8786562,0.38869685
+family torn apart grabby bride be wants farm wedding venue another sister does not,0,0.05016898,0.01036149,0.0050886287,0.092789985
+jets head coach addresses not appearing angry upset browns loss,0,0.01442941,0.006090622,0.001278125,0.038146865
+florida man sets fire house hour standoff shoplifted cigarettes,0,0.1997233,0.6117257,0.1685529,0.11037052
+north korea fires ballistic missile sea blames us destabilizing region,0,0.27189335,0.73348796,0.027288105,0.32791984
+black friday humidifier deals,1,0.77131575,0.41331822,0.73333675,0.766614
+trump replaces irs chief with bessent,1,0.98427874,0.99987435,0.9934302,0.9949588
+florida defensive lineman ejected spitting player during opponents game winning drive,0,0.00087971933,0.00022496609,0.00028278606,0.0018434549
+pope leo talks trump sex abuse scandals lgbtq welcome china first inte,1,0.95805216,0.9969734,0.99927586,0.924278
+us army soldiers charged connection base sex assault college student,1,0.7922125,0.73987526,0.6646805,0.63987905
+apple airtag price features,1,0.78234863,0.32022908,0.39358026,0.8814933
+masters golf tournament tiger woods leaderboard coverage,0,0.07550552,0.03160571,0.008241537,0.33802164
+jets player gives several browns fans f you blowout loss,0,0.034528077,0.0017140295,0.0017629476,0.006185552
+pennsylvania doctor allegedly tried setting home fire belong grandmother romantic rival,0,0.033308677,0.0545422,0.002148886,0.023067767
+us stakes companies trump sovereign wealth fund,1,0.8930733,0.8845689,0.9731625,0.8992627
+midwest pounded with snow in early blast,1,0.9999238,0.9999993,0.99907553,0.99873215
+new astronomer ceo describes unusual surreal coldplay kiss cam scandal,1,0.9727181,0.99096453,0.5117877,0.78631616
+woman quells internet hate after being misidentified phillies karen im red sox fan,0,0.015845124,0.0007605058,0.00039801348,0.015887205
+margot robbie jacob elordi give steamy preview wuthering heights first,1,0.8763848,0.0011018536,0.0073412247,0.75951904
+im andrew cuomo this why new york citys vote mayor,0,0.14307207,0.011106778,0.006855569,0.14456274
+michael jordan in rare interview i haven t picked up a basketball in years,1,0.9878006,0.9996983,0.9997192,0.93507695
+we should be in washington negotiating democrat calls on speaker johnson to bring house back,1,0.96909976,0.99789244,0.95891327,0.9465519
+midterm election news updates campaign trail updates,0,0.1251747,0.979502,0.9972813,0.0019184265
+department defense inspector general announces review lloyd austin hospitalization,0,0.1118032,0.69656014,0.17105596,0.13882071
+trump white house eu tariffs lumber pharma percent,1,0.99455583,0.9879077,0.97248036,0.9208731
+the view co host sunny hostin says pro lifers hypocritical have ar,0,0.00023957675,3.0826712e-09,0.0019534011,0.03857639
+trump warns hamas war resume terror group continues kill people gaza,0,0.121120244,0.055307627,0.011432327,0.16616678
+avalanches josh manson scraps kings jeff malott following huge hit nhl opener,0,0.012538472,2.7413804e-05,0.00016577587,0.014499204
+israel lets foreign countries drop aid gaza hunger crisis,1,0.89456445,0.5419838,0.7770971,0.71585923
+gop lawmakers sink johnson s effort to block new parents from remote voting,1,0.98976153,0.9999918,0.9997712,0.9253103
+best sports bras,1,0.9632667,0.99990976,0.988586,0.99811065
+common heart drug doubles off label anxiety aid driving surge prescriptions,0,0.063101836,0.00558425,0.00023623242,0.039559633
+top senate republican ready roll over democrats rule change confirm trump nominees,0,0.013776382,0.0012616058,0.0002458547,0.0019396739
+exclusive fannie mae freddie macs ny offices shutter response ag james corrupt practices,0,0.022519857,0.011997438,0.0004557078,0.0068577896
+best portable blenders,1,0.9810372,0.9998964,0.9847986,0.96853906
+mcconnell calls gop leaders after freezing mid news conference he was in good spirits,1,0.8878662,0.96142167,0.22489439,0.22025385
+missouri teen charged with murder after body of man shot times found hidden air mattress,0,0.14210044,0.37725842,0.10704768,0.5549867
+jury selection begins in double murder trial of alex murdaugh,1,0.99133146,0.9996414,0.99563247,0.9707162
+terry roziers attorney maintains innocence says government making deals devil cooperation,0,0.00992244,0.0023461361,0.018741518,0.11167296
+pentagon limit congress not going work lawmakers,1,0.8262981,0.76674545,0.5814605,0.37917775
+best home dog grooming products,1,0.82034695,0.9900219,0.9808595,0.9883759
+maryland us house district results,1,0.98099214,0.9996197,0.98667276,0.9832646
+far right influencer candace owens loses legal fight enter australia,1,0.9412052,0.9862422,0.85910195,0.8599392
+shift,1,0.9945754,0.9999999,0.9684872,0.989235
+pete hegseth expected to be grilled in confirmation hearing,1,0.99841833,0.9994499,0.9983059,0.9993463
+major study diet drinks raises questions health impact,0,0.121778205,0.037144117,0.18958417,0.21208556
+kristen bell regrets not dating more wishes she butterflied around before marriage dax shepard,0,0.0054153893,8.089346e-06,0.0002696146,0.0029726403
+top political courtroom moments,0,0.15778562,0.2537469,0.005352036,0.24528515
+democratic rep jared golden announces retirement trump district,1,0.78515583,0.5942015,0.63331336,0.22710887
+nfl approves new kickoff rules to boost returns and improve safety,1,0.9806651,0.80359566,0.809654,0.9373271
+patel discusses investigation into assassination of charlie kirk at senate hearing,1,0.9978759,0.9995529,0.99723476,0.9708919
+emotional moments feb,1,0.94684124,0.98206884,0.9781607,0.66640425
+fbis attack pro life catholics bidens america jim jordan warns,0,0.0005803655,2.4697008e-05,0.0015624186,0.0014139101
+giants jaxson dart chargers,1,0.43742597,0.005815365,0.10402439,0.2849932
+week pictures bernie s mittens trump s snub,1,0.9999999,1.0,0.9998342,0.9996247
+wheres winter,1,0.748914,0.54109883,0.4572272,0.07059241
+week pictures jan,1,0.9955396,0.99997985,0.99539787,0.9995721
+haley endorsed ex maryland gov hogan who wont run third party ticket,0,0.011585037,0.015232777,0.004396661,0.35120434
+nfl week aaron rodgers steelers,1,0.5941241,0.97721636,0.79163074,0.5995724
+blue jays game hero addison barger spent night before world series teammates hotel room pullout,0,0.00223307,0.00024058987,0.00015462295,0.006505204
+love is blind season denver reunion fans reaction,1,0.91677874,0.9200638,0.9507902,0.9446496
+biden wins new hampshire primary after write in campaign,0,0.8348875,0.9991053,0.9629082,0.97636116
+texas bus company sues chicago migrant drop offs,0,0.29456457,0.8398476,0.06628501,0.82852125
+north carolina plane crash causes highway fire leaves injured,0,0.2617772,0.6303482,0.09199097,0.49565744
+republicans join effort opposing bidens de facto ev mandate,0,0.10244118,0.14383471,0.17568801,0.565239
+remains victim identified,0,0.366469,0.07362642,0.9141142,0.58754885
+hunter biden ex business associate blasts bidens new claim sons business dealings malarkey,0,0.0035045857,0.0006677611,0.00011681648,0.006697037
+popular movement turns games and competitions into a chance for philanthropy,1,0.9889361,0.99996555,0.995806,0.9615451
+how officials contained mpox virus through vaccinations,1,0.98887104,0.9235782,0.98961335,0.88742423
+american culture quiz test yourself autumn amusements seasonal spices,0,0.009467604,0.00069172896,0.0005446053,0.006286791
+california store owner shot over pride flag displayed in shop,1,0.99140024,0.98098606,0.98416394,0.89814484
+dateline weekend mystery sneak peek murder in kitchen one,1,0.9998241,1.0,0.9994795,0.99539465
+military identifies marine killed camp pendleton training accident,0,0.100566074,0.08674676,0.3252701,0.16571112
+maryland jogger uses tiktok warn nefarious white van youre not safe,0,0.04770498,0.0033249205,0.0024511325,0.07280983
+trump asks supreme court rule plan end birthright citizenship,1,0.9864955,0.9575331,0.8974195,0.7260307
+bosnia srebrenica massacre anniversary europe genocide wwii,1,0.74106526,0.012705966,0.7069079,0.64624244
+republicans voter registration gains midterms politics desk,1,0.99413353,0.9994823,0.9978865,0.9889535
+taylor swift fake ai ad dupes fans,0,0.29686737,0.31265217,0.82351637,0.8666353
+zelenskyys dc meeting terence stamp morning rundown,1,0.99477106,0.9999924,0.9994216,0.97460663
+republican presidential debate,0,0.4384424,0.048133977,0.8669892,0.205186
+best prebiotic skin care,1,0.990436,0.9999958,0.99597794,0.99958485
+michael jordan wishes he could take magic pill play basketball again,0,0.053189576,0.009064173,0.006700054,0.013533854
+alleged members notorious kia boys car theft ring caught washington heists cops,0,0.010807871,0.0003706718,0.00013963315,0.015696134
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+mlb season begins can the dodgers be beaten,1,0.9694708,0.14449851,0.9446809,0.96840984
+german zoo kills healthy baboons didnt space house,1,0.8791841,0.23509176,0.28042865,0.09028263
+ex paramount exec sues company claims he fired being old white,0,0.19028977,0.42106655,0.6424173,0.28943738
+look republicans hand out monopoly style get out jail free cards mocking virginia ag hopeful jay jones scandals,0,0.0012365028,0.0004974446,0.00013270517,0.0069649797
+supreme court justices show skepticism trumps emergency tariff powers during oral arguments,0,0.018961951,0.00023067821,0.0006359724,0.006120718
+ohio house results,1,0.99335974,0.99999905,0.99436295,0.98975265
+russian media wagner boss prigozhin listed as passenger on crashed plane,1,0.83110255,0.8733485,0.72292864,0.61202455
+former nfl quarterback jay cutler released from prison one day early after serving dui sentence report,0,0.0058555095,0.0011075858,0.00063983473,0.0005298276
+jd vance predicts haley wouldnt survive dem attacks elected nominee baggage,0,0.002881793,1.718749e-05,0.00017535624,0.02155229
+blue state gubernatorial nominees trade barbs over crucial issue weeks ahead election day,0,0.002889798,6.5936064e-08,0.0001342005,0.000512294
+confederate memorial spared takedown judges order,0,0.432162,0.9439777,0.93530935,0.45740548
+ioc suggests no major sports competitions indonesia after country bars israeli gymnasts from championships,0,0.009568424,0.00017135277,0.00054660096,0.0020179516
+brian walshe charged in death of his wife ana walshe,1,0.9925013,0.99402434,0.9330679,0.99070054
+high tourist tax hawaii designed raise funds climate change challenged lawsuit,0,0.11302655,0.009520956,0.0014302034,0.33351982
+engravings shooters ammo exposes charlie kirk assassination motive,0,0.0434817,0.0011092641,0.028443662,0.06923345
+biden invites key congressional leaders critical meeting additional national security spending,0,0.008257259,0.0039311983,0.0028708498,0.009292863
+l a city council member discusses recovery after palisades fire,1,0.9985024,0.9999982,0.9987779,0.9890243
+federal judge orders oakland schools allow after school christian clubs equal access,0,0.020920865,0.013109816,0.0009028182,0.0117829945
+fight over policing dc moves congress parties split control,0,0.28688195,0.9435857,0.45286128,0.4848634
+how find your sample ballot election day races across states cities nationwide,0,0.011089613,0.00031559422,0.011086559,0.006021173
+death roll soars past in afghanistan after earthquake,1,0.9889992,0.9963875,0.9967296,0.80623925
+lil nas x apology music video could be step right direction christian rapper,0,0.1203265,0.12309666,0.16469665,0.39220682
+how ai is being used by law enforcement to help disrupt fentanyl production distribution,0,0.112164,0.7168086,0.5392099,0.8635478
+trump signs executive order tiktok deal know,1,0.9945544,0.9689971,0.8666572,0.99096173
+nintendo switch bundle cyber monday,1,0.9978923,0.9994336,0.9758572,0.9698648
+notorious scorecard killer linked decades old murder nearly years later,0,0.15373553,0.52431244,0.003173105,0.03907171
+watch teen arrested after alleged wild shovel attack police cruiser ritzy florida neighborhood,0,0.029560491,5.3513573e-05,0.000574278,0.009234308
+good news rare carillon instrument brings joy to community,1,0.9947777,0.99897754,0.99808323,0.9896096
+rhode island results,1,0.89385074,0.9939892,0.9955189,0.9614683
+super tuesday,1,0.9966822,0.99995303,0.9754008,0.8232277
+investigators say no red flags raised minneapolis church shooter,1,0.9397066,0.6991424,0.94614995,0.8253119
+la mayor announces new task force focused on smash and grab robberies,1,0.6183725,0.712017,0.7232239,0.91874945
+the best gardening gloves,1,0.9972222,0.99819154,0.97484344,0.96465623
+month space star factories aquanauts,1,0.9741776,0.9864587,0.90680146,0.76588863
+how artificial intelligence is changing amazon s workforce,1,0.99992776,0.99997735,0.9997787,0.9937735
+trump administration vet legal immigrant applicants anti americanism antisemitism,0,0.2950279,0.8232723,0.58519834,0.024614146
+ai revolutionized battlefield israel china lead development tech arms race,0,0.032216582,0.044751853,0.01340914,0.020243429
+florida gop chairman christian ziegler claims innocence will not resign,0,0.15735123,0.64866406,0.86494404,0.4664015
+christie says absolutely support desantis haley insists hes not dropping out race,0,0.0027295984,3.5859655e-05,0.00022175208,0.002054164
+best body lotions,1,0.97470844,0.99997663,0.9914854,0.9961183
+drake bet jannik sinner win us open,1,0.8507068,0.6359536,0.62996614,0.9085042
+white house touts fiery biden abortion speech despite flub frequent interruptions,0,0.027756304,0.00096868724,0.0003317179,0.017464725
+gop ag exposes doj funding soros backed group that trains left wing prosecutors,0,0.0003036712,1.670469e-06,0.00013550968,0.006064333
+nurse put leave major hospital after comments supporting charlie kirks death,0,0.053987037,0.07996868,0.010281944,0.028130118
+colorado democrats steer millions planned parenthood multi million dollar deficit looms,0,0.026882356,0.012752595,0.0004186582,0.017198829
+democrat shutdown next jeopardize us nuclear stockpile imminent furloughs white house,0,0.035709053,0.013262775,0.0006552952,0.021262685
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+charlie kirk leaves behind powerful christian faith legacy after tragic shooting,0,0.00743903,9.7639495e-05,0.00074785546,0.0005763211
+florida flesh eating bacteria risk who what area,1,0.78441197,0.619775,0.22144106,0.28363666
+political historical context trumps dc crackdown politics desk,1,0.91651493,0.8385428,0.99678564,0.92621785
+north carolina state supreme court results,1,0.94145447,0.85020196,0.9936148,0.97682947
+new notable miir draper james,1,0.997629,0.99999714,0.9975593,0.98793846
+female soldier graduates armys sniper school historic first,0,0.20889263,0.66088295,0.4907638,0.20945531
+disneys cant feel love box office heres reason why,0,0.06613641,0.060074024,0.02036591,0.074933924
+washington state consider ban hog tying manuel ellis death,0,0.22454573,0.9831135,0.8507028,0.43618065
+good news connection that started over sweets turns into life changing discovery,1,0.8013896,0.88932276,0.93271774,0.15419067
+today picture march,1,0.9383539,0.99989855,0.97735894,0.9483475
+nancy pelosi announces retirement from congress,1,0.7073131,0.70414376,0.858646,0.38362172
+migrants hoping enter us turn back un finds,0,0.36985293,0.92643154,0.88900787,0.1078953
+new york city mayor results,1,0.9933549,0.73917866,0.997721,0.9797793
+spains economy,1,0.90536493,0.999933,0.75451344,0.87700564
+california legislators pass redistricting plans put democratic drawn m,1,0.9967206,0.99773896,0.9996567,0.99872655
+athleta leggings sale,1,0.99448216,0.9999987,0.84828866,0.98443973
+chelsea clinton rips trumps disregard history white house ballroom construction,0,0.0720559,0.050315548,0.02323772,0.05045948
+charlie kirk death teachers professors nationwide fired disciplined s,1,0.94108564,0.9976739,0.99889934,0.9595422
+rude box up leftovers when someone else pays father son feud sparks debate,0,0.0006272816,2.8354748e-06,0.00021898746,0.00703592
+china used three private companies hack global telecoms us says,1,0.9803064,0.98558635,0.9408069,0.9267502
+dateline friday sneak peek the phantom,1,0.99992085,1.0,0.9994899,0.99956876
+rfk years later look back assassination bobby kennedy,1,0.78794163,0.26462635,0.11968337,0.2638282
+explosion mississippi chemical plant causes ammonia leak evacuations,1,0.7806364,0.2753989,0.40284517,0.20563863
+death delay safety recall product hazard,1,0.9547203,0.8936903,0.97229576,0.98540246
+member trans vegan cult pleads not guilty killing border patrol agent first hearing murder charge,0,0.013019326,0.002312205,0.00013825158,0.03675637
+guardians pitchers paid leave extended indefinitely mlb continues gambling probe,0,0.034965478,0.4243844,0.0032793772,0.00759701
+ex astro faces sign stealing backlash ripping yoshinobu yamamotos historic deal dodgers,0,0.011780718,0.0014495434,0.000140603,0.015538847
+embattled harvard president attends menorah lighting campus amid antisemitism backlash performative,0,0.00073243526,3.311605e-05,0.00023966494,0.0026718366
+five americans detained for years in iran finally out of prison,1,0.98679847,0.98731416,0.989286,0.9291542
+week pictures nation grapples shootings big boat gets stuck,1,0.95529026,0.9691786,0.9288235,0.9170706
+previous cdc directors accuse rfk jr endangering all americans ny times essay,0,0.0023779608,6.672823e-05,0.0018635206,0.008447584
+national guard troops arrive dc execute trumps order address crime,1,0.79278284,0.3031073,0.1998803,0.34291297
+how to clean coffee maker,1,0.97727203,0.99997604,0.9955331,0.992438
+hotels resorts accused charging too many fees sending fed up vacationers overseas cheaper deals,0,0.0016971979,3.971877e-06,0.0001692769,0.015964521
+fox news politics newsletter government shutdown drags,0,0.0010001232,2.3680855e-06,0.0006533677,0.0020268692
+green card applicants immigrants removal proceedings uscis,1,0.8857455,0.9194477,0.960792,0.83440095
+southwest passenger entire plane was screaming during close call,1,0.9915489,0.99919015,0.99691075,0.9371664
+megan fox makes rare public appearance blood dripping gown after giving birth march,0,0.017364692,1.9265746e-05,0.00046744457,0.010761406
+south korean nationals leave us immigration raid hyundai,1,0.87099177,0.3376963,0.91351396,0.9301002
+taylor swift travis kelce kevin costner jewel grow stronger celebrity astrologer,0,0.01000721,0.0047940817,0.029769925,0.015039409
+florida ag announces probe sanctuary jurisdictions give trucking licenses illegal immigrants,0,0.00014684377,1.3267995e-06,0.00023439783,0.0004041882
+sen lankford says claims that gop weaponizing hunger over snap is painful spin full interview,1,0.870298,0.9808497,0.8533249,0.91608745
+pakistan bombing death toll climbs wounded officer dies,0,0.53591543,0.88367385,0.81403005,0.96681553
+elite veterans group mobilizes rescue us children trafficked out country,0,0.06985868,0.0068639205,0.00016982494,0.040066823
+sri lanka lawmakers face backlash controversial internet safety bill,0,0.20195208,0.47688156,0.76608443,0.5717638
+white house pressed about trump seemingly changing his tune project,0,0.23423277,0.67292714,0.6096078,0.1442239
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+charlie sheen claims bill clinton tried make move his girlfriend,0,0.19320294,0.47272152,0.057694476,0.067237906
+parents missing camp mystic camper say devastated plan reopen,1,0.98031026,0.99500173,0.9765877,0.44035566
+senate dems clash over why duffy reducing flights air traffic ahead thanksgiving,0,0.0026011656,3.5166752e-06,0.00031610855,0.00096813374
+americans among those trapped in haiti s chaos and violence,1,0.9999913,1.0,0.9997713,0.9987167
+life pictures founding father rock roll little richard dies,1,0.9310924,0.8347199,0.94846106,0.9734644
+former attorney family man accused killing gabby petito files third amended complaint lawsuit,0,0.011589078,0.0006537193,0.00016417529,0.01190812
+border patrol agent shot woman bragged text messages chicago,1,0.84207374,0.5458367,0.40579614,0.4152244
+nationals set hire blake butera manager would youngest over years reports,0,0.024386879,8.698818e-05,0.00023540815,0.010989741
+hurricane erin expected grow moves atlantic,1,0.97935164,0.99982303,0.9925137,0.9875739
+north carolina official accused spiking ice cream,1,0.8786956,0.9701737,0.45304692,0.84099257
+ai which jobs are skilled trades protected what to know,1,0.9200342,0.9598833,0.2499087,0.9684314
+fani willis trial might happen faster if trump continues to attack prosecutor fmr ga ag says,1,0.8349072,0.46231985,0.98310757,0.3651296
+dan gainor england doesnt have free speech wants take ours away too,0,0.0015198621,6.1951164e-06,0.00017294995,0.020695504
+russias lavrov looks draw china ukraines security guarantees,0,0.16691904,0.36876276,0.5776477,0.9113444
+joan collins teases her next big career move while sizzling white swimsuit at,0,0.0050304923,1.1879449e-05,0.008410289,0.005511375
+danny trejo recalls dead drunk sober years,0,0.15576188,0.8506087,0.2945156,0.25832266
+meet press september,1,0.9831838,0.86264265,0.9913537,0.91473496
+woman sues colorado police for tasing incident,1,0.9940726,0.9908206,0.966383,0.93175894
+amazon prime day deals,1,0.97002214,0.9789505,0.67541593,0.9871143
+fenway park concession workers go strike red sox weekend games,1,0.74682117,0.04339342,0.9443301,0.7118065
+young mets fan s emotional reaction after being given chance to call the game,1,0.83781344,0.9999248,0.99975365,0.92340726
+trump administration touts low labor day gas prices rising wages workers,0,0.25210068,0.8689345,0.94289225,0.62419224
+trump meets former hamas hostage edan alexander oct anniversary,0,0.2125283,0.16787952,0.24816038,0.4810969
+national archives hand over biden records including email aliases,0,0.15597557,0.014320315,0.49574742,0.4786587
+biden admin unveils strict hydrogen regulations victory environmentalists,0,0.028820567,0.06546473,0.04169293,0.048658434
+brazil methanol poisonings top cases after deadly tainted liquor fuels nationwide panic,0,0.04389822,0.09749461,0.0016558777,0.092802495
+best amazon prime day deals,1,0.9929369,0.98294526,0.5561879,0.9998186
+photos camp fire devastates paradise california forcing thousands evacuate,1,0.87833095,0.9270109,0.52449375,0.60887074
+fatherlessness true root causes crime america jason riley,0,0.0046070917,0.006713246,0.0011896148,0.048755735
+johnny manziel aint nobody scared alabama after shocking florida state upset loss,0,0.00015111815,1.0091105e-06,0.00011832514,0.00078137615
+white house provides trump health update after mri scan concerns swirled,0,0.10806262,0.14953509,0.03410578,0.23510216
+son billionaire patriots owner josh kraft drops boston mayors race mic,1,0.5109635,0.8441429,0.9927065,0.5403709
+police dog finds missing ear old boy in michigan,1,0.9846261,0.99852705,0.9797323,0.98155254
+oklahoma state conservative students press charges demand accountability after harassment table,0,0.066477,0.09792145,0.0011467034,0.022395516
+congress doesnt want talk alex acosta epsteins sweetheart deal maker,1,0.88791925,0.9989611,0.8216658,0.8791741
+anti israel celebrities rachel zegler ms rachel named among glamours women year,0,0.0035897698,4.3102377e-06,0.00012696601,0.007826383
+mixed day on wall street amid tariff turmoil,1,0.9975327,0.99995995,0.99780804,0.9740906
+deadly israeli strikes rain idf advances push take gaza city,1,0.8902059,0.78412956,0.6366173,0.7085272
+best bunion treatment at home,1,0.9975847,0.9629858,0.9946002,0.99933416
+california senator dianne feinstein hospitalized after a minor fall in her home,1,0.7964118,0.8728768,0.90358746,0.5648546
+patel cuts ties comeys fbi made adl organization faces backlash tpusa criticism,0,0.002050283,2.5050347e-05,0.0002218756,0.13200319
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+democrats slam biden bypassing congress strike yemen,0,0.2514488,0.8727211,0.6629205,0.8054696
+billion people,1,0.9832686,0.9953584,0.99336255,0.9523133
+this day history jan steve jobs introduces apple iphone macworld san francisco,0,0.0009610197,0.00020803537,0.0003413359,0.019978603
+white house begins laying off federal workers amid government shutdown,1,0.8294546,0.789968,0.8550816,0.62462264
+vance denies bolton investigation stems trump criticism,1,0.92027825,0.88699394,0.96609133,0.8089498
+medical device dangers,1,0.8858617,0.9804081,0.37653926,0.37087175
+dead injured fast train collides truck eastern czech republic,0,0.029664561,0.20762774,0.22721164,0.03016191
+utah us house district results,1,0.9736405,0.9998734,0.9934289,0.9930854
+gunmen killed brooklyn bar shooting police say,1,0.90532273,0.646144,0.80122846,0.6330525
+andrew cuomo says schumer jeffries doing the right thing amid shutdown full interview,1,0.8471089,0.95729,0.9923574,0.30465394
+hacker exploits ai chatbot cybercrime spree,0,0.15719752,0.34047756,0.28483078,0.8774511
+best amazon labor day sales,1,0.8847812,0.9845201,0.9626064,0.99961984
+gisele bundchen tom brady two different ways parenting,0,0.08923251,0.19059592,0.018420592,0.6009947
+air traffic controllers union chief says it will take months to recover from shutdown,1,0.9125168,0.7778478,0.9963259,0.7623111
+iconic moments from dodgers blue jays game thriller,0,0.066249974,0.016998237,0.01649375,0.36817443
+body israeli hostage who held nearly days gaza recovered,0,0.25855917,0.93702805,0.9144146,0.7861386
+march bestsellers apple spanx neutrogena,1,0.98731333,0.9999974,0.98068947,0.9903998
+nightly news full broadcast november,1,0.9926461,0.99969673,0.9977665,0.99913603
+social sleep apnea could ruining your weekend rest study suggests,0,0.07094601,0.034343343,0.0020274478,0.0146148335
+jen psaki urges democrats burn dnc talking points talk like human being,0,0.0023164416,4.285471e-08,0.00016942044,0.004875961
+cdc rfk jr senate hearing vaccine panel review susan monarez,1,0.9801195,0.9942009,0.9668161,0.9693347
+vikings kirk cousins admits tough watching playoff games gives update achilles rehab,0,0.0017983647,0.0010894176,0.00013549339,0.002500557
+an inside look at u s drone operations amid search for hostages held by hamas,1,0.99960655,0.9999857,0.9990915,0.99843746
+clear introduces egate for faster airport security check in,1,0.98066413,0.9977654,0.98348445,0.9258343
+photos show scenes fear chaos ukraine after russian missile strikes,1,0.9290778,0.9802665,0.882146,0.62291783
+trump admin weigh us citizenship applicants positive contributions good moral character,0,0.05233847,0.00019069295,0.008414632,0.01412934
+florida am and howard face off in hbcu national championship,0,0.4854934,0.9974154,0.908333,0.9506334
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+wild card matchup between bills steelers postponed monday due winter storm,0,0.032759834,0.0020610923,0.007850502,0.16389634
+blue city police blasted for embarrassing tips to robbery victims as crime spikes veteran officer says,0,0.0033966138,0.008226467,0.00083968946,0.0026136632
+bidens auto pen pardons disturbed doj brass docs show raising questions whether legally binding,0,0.013816127,0.00023384247,0.0001530191,0.035099655
+olympian simone biles admits gymnastics comeback was unlikely never thought i would compete again,0,0.13140069,0.013632076,0.010266403,0.024469197
+hamburger helper sales surge americans tighten budgets seek cheap filling meals,0,0.07279044,0.0021249086,0.00045282577,0.06301008
+the supermarket chains include aldi which is expanding with more than new stores in the united states at a time when food prices are percent higher than before the pandemic nbc news sam brock reports,1,0.94247764,0.975138,0.99308175,0.9889681
+real estate brokerage compass buy rival anywhere billion deal,1,0.91782594,0.84470797,0.9886319,0.80924517
+stocking up before tariffs impact prices,1,0.85389566,0.9990677,0.98255646,0.926897
+new products amazon adidas keurig,1,0.99010414,0.87164545,0.9663334,0.99056935
+minnesota girls softball players react after judge throws out lawsuit over transgender pitcher,0,0.03745847,0.0001797342,0.00060739217,0.0024493379
+benny johnson says new york times downplayed dangers his wife newborn faced during arson,0,0.017547036,0.00043574974,0.00044330402,0.008888931
+several senior ukrainian officials resign after corruption allegations,1,0.86144507,0.85822326,0.9705394,0.6581204
+desantis declares iowa goalpost fox news town hall going to do well here,0,0.0011594992,0.00043799984,0.0019586885,0.0024468692
+rockies giants get benches clearing scrap after rafael devers admires home run,0,0.029975906,0.0012472495,0.00030024888,0.106068954
+a look back at stay tuned now on its one year anniversary,1,0.99003756,0.9943566,0.9661943,0.5514545
+union pacific warns border crossing closing migrant crisis hurts cross border trade christmas nears,0,0.010874888,0.00011144609,0.00011340598,0.006103882
+north carolina us house district results,1,0.9792809,0.9989557,0.989096,0.9966748
+one on one with iran s president,1,1.0,1.0,0.99976236,0.99995065
+cartel human smuggling business turning entire border towns war zones,0,0.08487165,0.069631875,0.0863521,0.30229604
+missouri house results,1,0.99097025,0.99999964,0.9964126,0.9809533
+high tensions among cornell students amid israel hamas war,1,0.99116546,0.99895215,0.97451866,0.31117758
+media matters receives millions democrat megadonors leaked donor list reveals,0,0.037263036,0.002994467,0.00062495377,0.018655239
+south carolina ballot measures,1,0.9769793,0.99117494,0.964563,0.97041714
+travis kelce gives blunt response athlete year nomination,0,0.19454113,0.5267098,0.6917647,0.6205229
+costco ozempic wegovy discount insurance,1,0.8872437,0.9222365,0.908973,0.96234924
+arizona house results,1,0.98566794,0.9941121,0.9937279,0.9732021
+bowflex adjustable dumbbells recall,1,0.89440536,0.99871767,0.86093414,0.8381572
+best pregnancy safe skin care,1,0.9805696,0.9999298,0.9880866,0.99978036
+customers sue sneaker company shoes cause noisy embarrassing squeak,1,0.88412595,0.50297326,0.34686372,0.5047324
+dwayne johnsons fear fueled mma style transformation his most challenging role yet,0,0.07204512,6.927176e-05,0.0004674216,0.0036152247
+government shutdown role reversal politics desk,1,0.99803144,0.99998975,0.9994168,0.99667716
+cam newton fires back tua tagovailoa anybody can go response war words,0,0.04756941,5.620078e-05,0.00015177623,0.0109723
+utah gov spencer cox shares new details about charlie kirk shooting suspect full interview,1,0.96402633,0.9944167,0.928218,0.65992117
+utah us house district results,1,0.9736405,0.9998734,0.9934289,0.9930854
+upenns wharton board attempts increase pressure magill resign report,0,0.0892236,0.007459415,0.16376556,0.20345855
+drug dealer sentence was commuted trump guilty violating terms release,1,0.94633704,0.93230075,0.95490265,0.7370938
+omars net worth jumps much new disclosure claiming not millionaire,0,0.18888488,0.036651228,0.09889845,0.43291426
+pawn stars boss rick harrison calls out vegas pricing ticks people off,0,0.0038059654,7.156907e-05,0.0048260423,0.1439079
+florida mayor predicts substantial exodus nyc businesses mamdani wins,0,0.011382724,0.00042514896,0.00068803044,0.03496322
+ucla head coach chip kelly sad destruction pac we failed,0,0.037076294,0.05066329,0.05646112,0.18141823
+memoir virginia giuffre,1,0.9019275,0.96829545,0.95925444,0.93378186
+louisiana police chiefs federally charged,1,0.83134377,0.6600133,0.0690414,0.89349234
+louisville ups plane crash caught cctv footage,0,0.41869667,0.82368594,0.2830398,0.6477502
+atlanta shooting suspect said he blamed covid vaccine for health problems,1,0.94356745,0.8221841,0.98221403,0.57407236
+the sopranos turns look back james gandolfini edie falco jamie lynn sigler,0,0.009572646,1.6762599e-05,0.0030673894,0.024090739
+sneak peek keith morrison reports the story of sante kimes the devil wore white dateline,1,0.98676646,1.0,0.9993962,0.9913539
+morning briefing,1,0.97643834,0.9998802,0.9970741,0.27852944
+house speaker johnson pushes through spending bill setting stage to avoid shutdown,1,0.67459553,0.35146648,0.93303585,0.041881885
+us open honey deuce price inflation,1,0.782893,0.10443557,0.41309687,0.8544114
+women reveal icks men killing lady viral trend,0,0.12684987,0.21500239,0.23850551,0.58699924
+epstein documents house committee releases transcript former us attorney who negotiated plea deal,0,0.026230706,0.0010045216,0.00019795042,0.009222092
+how assemblies of god churches allegedly shielded predators as they abused children,1,0.9198378,0.9604678,0.629633,0.27725625
+funeral for pope emeritus benedict xvi held at the vatican,1,0.9994642,0.98667496,0.9823294,0.9723832
+jd vance protest england the cotswolds jeremy clarkson david cameron,1,0.87785816,0.7690944,0.09362593,0.67579323
+acting ice director todd lyons calls dallas facility shooting worst ni,1,0.84989315,0.9580706,0.9994752,0.77453476
+katie couric spoofs controversial sydney sweeney ad promote colon cancer screenings,0,0.017313054,0.00020415876,0.0031917319,0.020702908
+aquaman star jason momoa home lisa bonet divorce,0,0.2248259,0.14739099,0.1698276,0.62315845
+new wildfire prompts evacuations in los angeles as dozens rage out west,1,0.9406581,0.9772207,0.9955212,0.90404207
+medicube prime big deal days sale,1,0.93473876,0.7633439,0.8300822,0.8966126
+ice agents break car window arrest resisting illegal immigrant exclusive fox news ride along,0,0.00013518895,8.85093e-08,0.0001256665,0.0006848096
+graves california cemetery robbed name plates week after similar incident nearby,0,0.023460433,0.0012542419,0.0076951743,0.035704065
+mavericks fire general manager months after infamous luka doncic trade,0,0.13835923,0.010132119,0.013952345,0.08935664
+crosley record player,1,0.8351648,0.03336421,0.5121223,0.7182762
+best sheet masks,1,0.94139725,0.99961287,0.9948025,0.9983895
+new police chase technology aims to make pursuits safer,1,0.9885605,0.9985947,0.97454923,0.9718113
+two survivors in custody after u s strike on alleged venezuelan cartel boat,1,0.9998568,0.99999976,0.99888533,0.9990872
+new body camera video shows rescues during fire at assisted living facility,1,0.9980246,0.9999833,0.9974369,0.6518507
+grok video generator will spicy mode says xai employee,1,0.9953851,0.99997556,0.9976732,0.99668497
+giants brian daboll talks starting jaxson dart over russell wilson its my decision,0,0.00072636845,2.4915629e-08,0.00014792194,0.00023184487
+british police release details suspects shocking train attack update victims,0,0.13036662,0.14511967,0.0047756117,0.13710433
+gop gubernatorial hopeful predicts shutdown fight haunt dems critical elections,0,0.0034259325,2.3730863e-06,0.00013874179,0.0012527185
+amy bradley disappearance sees major new leads investigators renew decades old search report,0,0.006377688,0.0014401218,0.0001250076,0.003387909
+amazon prime day mattress deals,1,0.89651734,0.8309052,0.38263854,0.96511614
+portland trail blazers sold hurricanes owner,1,0.7983362,0.539924,0.5366396,0.7119764
+fox news politics newsletter trump honors veterans at arlington national ceremony,0,0.0147415595,1.9560719e-05,0.0063124835,0.0017155012
+inflation eases to percent according to december report,1,0.9950152,0.9992261,0.9958182,0.86452526
+alaska tsunami earthquake,1,0.9705236,0.99998534,0.88205236,0.89029795
+ghislaine maxwells family appeals trump battle epstein files,1,0.8991601,0.62735206,0.7390858,0.7931072
+mma star ben askren double lung transplant,1,0.87730867,0.778509,0.43032673,0.92087775
+jon gosselin accuses kate affair bodyguard confirms new relationship,0,0.012776293,0.018250467,0.336889,0.57099295
+obama tells assad quit,1,0.99567884,0.99982244,0.98834527,0.52005374
+exclusive father of nursing student killed in georgia speaks out for first time,1,0.99844426,0.9999901,0.99816775,0.99177027
+newsom ex chief staff accused steal campaign funds former health sec,1,0.58539855,0.01081953,0.69478124,0.44715726
+best chapped lips treatments balms,1,0.97410166,0.92922854,0.94305646,0.9919966
+school principal vincent brothers concocted elaborate alibi murdering family,0,0.121201895,0.94772804,0.7294288,0.32013804
+week pictures jan feb,1,0.99022293,0.9930327,0.99573874,0.99884796
+two years after hamas oct massacre hostages dead alive remain captivity,0,0.04167871,6.195228e-05,0.0017984231,0.027630696
+revoking visas over charlie kirk assassination remarks supported tpusa attendees,0,0.06578634,1.6280876e-05,0.002262655,0.0076812627
+maine residents mourn record high tide washes away historic fishing shacks,0,0.03808138,0.02083073,0.0068130144,0.045832638
+judge rules doge efforts to close usaid likely unconstitutional,1,0.9527954,0.4472053,0.39034566,0.9350733
+supreme court allows trump withhold billion foreign aid funding,1,0.9838044,0.8417485,0.8897834,0.9325436
+trump declines commit two state solution after historic gaza peace deal well have see,0,0.03317863,0.066010825,0.00028892249,0.105889395
+jewish man behind nyc synagogue tunnel viral video thread says content flipped antisemitic propaganda,0,0.00607546,0.00026764252,0.00012245405,0.002813244
+israel gazas nasser hospital four missiles,1,0.9783434,0.9812819,0.9966186,0.98692024
+tourists japan spooked comic book predicts doomsday,1,0.84435654,0.43152896,0.7495945,0.2752634
+bed bath beyond haven brand,1,0.9831829,0.99999833,0.8652511,0.68373334
+mothers day beauty gifts,1,0.6013046,0.44764745,0.25029278,0.26573053
+venice film festival award winners,1,0.98074144,0.99888283,0.7200474,0.9384868
+firefighters battle another texas wildfire,1,0.94363546,0.9947889,0.9965713,0.9854285
+medical examiner finds midtown manhattan shooting suspect had low grade c t e,1,0.9801762,0.98709583,0.27040905,0.756236
+sylvester stallone says florida fits my personality he leaves hollywood good,0,0.007863802,2.9199553e-06,0.0010641736,0.007618517
+oral care,1,0.8681935,0.9751865,0.99180436,0.57843846
+marco rubio says russia and ukraine both have to give something up for peace full interview,1,0.9859725,0.994934,0.9992107,0.9850885
+trump declares reawakening warrior spirit unwavering support military i have your backs,0,0.016117938,1.10863775e-05,0.00063498336,0.0018494468
+nfl legend calls out disinterested dolphins after blowout loss browns,0,0.005475108,0.00014180414,0.0002642764,0.009522152
+high school senior speaks cancel culture like walking over landmines,0,0.09278718,0.14005518,0.013135789,0.100940116
+nightly news full broadcast august,1,0.9862926,0.9999951,0.9980088,0.9988667
+first fox dhs chief slams violent anarchists pledges full support federal agents,0,0.009827721,0.00013294417,0.000719739,0.010350177
+democrats say polling useless trump pulls biden surveys,0,0.25145268,0.9864044,0.8542926,0.9220953
+bike riding youths terrorize dem run city mobs swarm roads while mayor stays silent chaos,0,0.00019795568,2.5911277e-06,0.00015432954,0.00039600118
+moon landing tops academys most impactful tv moments list milestone emmys,0,0.042613365,0.002377074,0.0020301098,0.03586154
+space travel may accelerate aging stem cells much fold study says,1,0.70256305,0.14101616,0.3857412,0.17895529
+warehouse clubs comparison,1,0.9157832,0.28147405,0.9639257,0.7024115
+several flights delayed amid winter weather conditions,1,0.9646602,0.9474617,0.99079263,0.8780276
+who is susie wiles a top trump adviser playing a key role in his campaign,1,0.95950735,0.8960484,0.89345413,0.96162754
+nightly news full broadcast april,1,0.99345654,0.9999962,0.99809164,0.9974738
+angel baby saved florida cops provides awesome christmas present ever adoptive family sheriff,0,0.0039425297,1.824664e-05,0.0001324186,0.0005048019
+trump pushed michigan election officials not certify results phone call report,0,0.11187419,0.12160999,0.036807846,0.079510525
+harry styles berlin marathon,1,0.9307611,0.70883197,0.9199677,0.57903945
+best ice cream makers,1,0.99596524,0.9996667,0.9941208,0.99433905
+maryland us house district results,1,0.98099214,0.9996197,0.98667276,0.9832646
+dhs takes pritzkers smorgasbord lies releases list debunking his claims,0,0.14811935,0.35091317,0.01210594,0.032856293
+millie bobby brown boldly defends herself against cruel attacks her appearance,0,0.013424793,0.006296969,0.17919317,0.046294436
+flight cancellations inch one day senate passes bill end shutdown,1,0.79368126,0.8539075,0.79418856,0.2568739
+collins questions monarez about kennedy pushing her to approve vaccine recommendations,1,0.9743832,0.93198305,0.9956891,0.32273746
+jesse eisenberg reveals donating kidney stranger,1,0.7609511,0.004260041,0.5722184,0.23028722
+trump signs proclamation commemorating abbey gate attack anniversary gold star families,0,0.025898317,0.00013966617,0.00041800097,0.012131901
+federal judge orders ohio state strauss sex abuse victims mediation,1,0.9243994,0.9427203,0.75326365,0.55781215
+jill biden defends president from direct questions health age hes lived history,0,0.0061373212,0.007834689,0.0002517661,0.028218
+new notable amazon peloton puma target,1,0.99781394,1.0,0.99855965,0.9907901
+federal judges criticize scotus dead lisbon funicular crash morning,1,0.8671617,0.6468715,0.38654384,0.39241526
+amazon prime day deals,1,0.97002214,0.9789505,0.67541593,0.9871143
+faith jesus smartest scariest most thrilling fulfilling path one take texas pastor,0,0.00066852197,1.3211631e-05,0.00012829866,0.0004347975
+bookmaker baseball star shohei ohtanis interpreter sentenced,1,0.8680353,0.50803775,0.954195,0.8159338
+emmys red carpet winners live updates,1,0.98331255,0.99864775,0.9993492,0.50077087
+week pictures august,1,0.97912884,0.99999595,0.99684143,0.97979224
+the future of travel,1,0.9999094,0.99988425,0.9968232,0.9931103
+rand paul declares he is never nikki weighs in presidential race,0,0.2618026,0.6842318,0.9574046,0.9229477
+national poll slaps democrats with worst rating key category,0,0.2160656,0.5840024,0.31497315,0.7638633
+drones blasting acdc are helping biologists protect cattle wolves,1,0.97054726,0.99603915,0.9957761,0.8145033
+senate moves declare conservative icons birthday national day remembrance charlie kirk,0,0.0055513014,0.0007252445,0.00044191565,0.0149960285
+small plane crash rural massachusetts leaves multiple fatalities authorities say,0,0.14145312,0.5765182,0.004111759,0.09162363
+raw cat food recall,1,0.9957802,0.9910759,0.9297976,0.98371613
+waymo granted first permit begin testing autonomous vehicles new york,1,0.7683395,0.7245764,0.6951773,0.6495128
+trump allies urge white house to rein in elon musk s media interviews,1,0.99574417,0.99291784,0.99983096,0.9995696
+lab monkeys escape from overturned truck in mississippi,1,0.9969639,0.890731,0.9989417,0.955689
+frozen shrimp recalled possible radioactive contamination fda says,1,0.98544264,0.9115792,0.8453066,0.69920516
+dnc chair pledges facilitate conversation party israel clashing resolu,1,0.84178716,0.71056646,0.9994184,0.57634616
+maryland residents tell don lemon approve trumps crime crackdown hope baltimore next,0,0.0005550023,4.436311e-05,0.00012354975,0.0037887534
+trump marks days of second term at michigan rally,1,0.9970534,0.9829593,0.9980373,0.99768615
+gop frontrunner sam brown crosshairs skipping nevada senate debate,0,0.2740522,0.84373504,0.7469858,0.18024158
+u s to send aircraft carrier to caribbean,1,0.9999896,1.0,0.99898225,0.9999243
+trump to appear in miami federal court after being indicted in mar a lago classified records probe,0,0.06809706,0.3086813,0.3797952,0.78671455
+university southern california grad student charged drugging raping,1,0.9498321,0.9080478,0.9582715,0.717471
+haley phillips outperform new hampshire trump biden horse race,0,0.15178476,0.38528812,0.55386806,0.31526646
+historic change americans buy groceries underway snap benefit cuts beg,1,0.77557725,0.9477352,0.95503575,0.58190936
+biden and harris campaign together in north carolina,1,0.9968231,0.9915856,0.99312055,0.9997837
+cia review intelligence report election russian interference,1,0.9337317,0.905322,0.90721864,0.9574168
+emotional moments feb,1,0.94684124,0.98206884,0.9781607,0.66640425
+gun supplier lawsuit alec baldwin rust,1,0.88831234,0.58532226,0.74883336,0.6273156
+reno air race crash,1,0.97168463,0.9960049,0.6614857,0.96034676
+venezuelan military jets buzz us navy ship highly provocative move pentagon says,0,0.0067878803,6.589574e-05,0.00012969215,0.0030736013
+fantasy football expert matthew berry gives his nfl red green flags heading week,0,0.0032887268,0.0001355177,0.00026568738,0.0018676353
+limp bizkit bassist sam rivers dies,1,0.81623316,0.21452928,0.9414402,0.8946352
+open air drug use overdoses push democrats introduce overhaul first nation decriminalization law,0,0.0029122476,0.00016045551,0.00022821665,0.0022849068
+kilmar abrego garcia what to know,1,0.93396777,0.60080475,0.89279014,0.98921925
+senate dems emboldened shutdown strategy after election sweep,0,0.11989865,0.201581,0.07852447,0.05240589
+nato chief issues vague warning ukraine russia war prepared bad news,0,0.010816561,0.107194364,0.0043131826,0.019048115
+fbi director calls minneapolis school shooting barbaric domestic terrorism anti religious motives,0,0.035685387,0.0013075618,0.00028148445,0.01564274
+shooting confirmed at minneapolis catholic school shooter contained,0,0.4816569,0.98553073,0.98208874,0.90436447
+jaguars travis hunter shares field woman he had heartwarming encounter airplane,0,0.032001127,4.2976204e-05,0.00013192568,0.04690784
+houthi cruise missile fired yemen toward us warship shot down fighter jet centcom,0,0.002065074,5.4965662e-06,0.00011807627,0.00076136936
+japan sanae takaichi elected leader liberal democratic party,1,0.8630273,0.9895275,0.92665505,0.7007518
+quadruple murder suspect accused killing year old dallas home commits suicide police chase,0,0.005106592,0.0003618011,0.00012798792,0.008569419
+jewelry sales outperform us spending luxury goods falters citi report,1,0.7908738,0.23153052,0.68423325,0.12598433
+ryan routh trial begins after jury seated trump assassination attempt case,0,0.03490951,0.0024111003,0.0062460527,0.035305623
+brian laundrie search gabby petito police,0,0.05967074,0.01055045,0.11867692,0.0036090913
+apparent road rage incident sparks deadly houston shooting spree across cities leaving dead,0,0.05885148,0.002082067,0.0004950416,0.0021928404
+pennsylvania politicians spar taylor swift era bizarre house debate,0,0.17140207,0.13813955,0.18919255,0.21510719
+live updates miami building collapse search missing third day,0,0.48774812,0.90172726,0.9995535,0.5208171
+women turning black market dangerous abortion pills pro life organization says,0,0.011798818,0.00072261115,0.0016200012,0.2613362
+manhunt ignites in major us city after accused murderer walks free in monumental mistake victims mother,0,0.017390195,0.004381692,0.0036177055,0.013084127
+remembering jane goodall for a legacy she forged in the wild,1,0.9975212,0.99483156,0.9961796,0.9950659
+swatting advanced prank calls digital terrorism expert,0,0.19510639,0.8735699,0.47652262,0.11989723
+bill belichick knows exactly what he wants next coaching gig report,0,0.007020526,2.0089285e-05,0.00094338105,0.00095774094
+trump orders pentagon begin testing nuclear weapons immediately,1,0.83321774,0.80736965,0.8783559,0.5591565
+black friday bestsellers,1,0.9945287,0.99943966,0.9540687,0.99693066
+bucket list solo travelers,0,0.28240657,0.35527748,0.65459514,0.3184448
+former mlb pitcher adam wainwright discusses what he misses about baseball amid new era sport,0,0.10193239,0.00014671346,0.0014550193,0.011980375
+daughter new mexicos last republican senator running fathers old seat,0,0.09809681,0.55391586,0.11211801,0.48144412
+supreme court upholds law that could ban tiktok though its future remains uncertain,1,0.7242184,0.065055124,0.7692389,0.065470956
+trump booed attending washington commanders football game,1,0.8201893,0.4857702,0.85200614,0.9175526
+obituaries,1,0.9992879,1.0,0.91804606,0.91143215
+sneak peek the bad man andrea canning reports the murder of cathy krauseneck friday dateline,1,0.98542887,0.9999999,0.9995989,0.9940853
+climate groups urge speaker johnson fight back bidens green new deal agenda,0,0.025933612,0.00031893834,0.00031562374,0.18224537
