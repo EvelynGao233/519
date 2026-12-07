@@ -1,0 +1,188 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{mathtools,bbm}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{algorithmicx}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[colorlinks,linkcolor=blue]{hyperref}
+\usepackage[noabbrev]{cleveref}
+\usepackage{courier}
+\usepackage{enumitem}
+\usepackage[parfill]{parskip}
+\usepackage{multicol}
+\usepackage{listings}
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage{booktabs}
+
+
+
+\setlist[itemize]{itemsep=.01cm, topsep=.01cm}
+\setlist[enumerate]{itemsep=.01cm, topsep=.01cm}
+
+
+\oddsidemargin 0in
+\evensidemargin 0in
+\textwidth 6.5in
+\topmargin -0.5in
+\textheight 9.0in
+\setlength{\parskip}{8pt}
+
+\newcommand{\head}[4]{
+\thispagestyle{plain}
+\newpage
+\setcounter{page}{1}
+\noindent
+\begin{center}
+\framebox{ \vbox{ \hbox to 6.28in
+{CIS 4190/5190: Applied Machine Learning \hfill #1}
+\vspace{4mm}
+\hbox to 6.28in
+{\hspace{1.2in}\large\bf\mbox{#2}}
+\vspace{4mm}
+\hbox to 6.28in
+{{\it #3 \hfill #4}}
+}}
+\end{center}
+}
+
+
+
+\begin{document}
+\head{Fall 2026}{Fox or NBC? News Source from Headline Links}{Team Members: Yuxin Gao, Sihan Wang, Weiyi Fan}{Project: News Source}
+
+\section{Introduction}
+
+The task is binary: given only the headline part of a news link (for example \texttt{/biden-signs-infrastructure-bill}), predict whether the article is from Fox News or NBC News. The leaderboard strips the website name, the section and every word containing a digit, so a model sees nothing but headline words. Three rules of the backend shaped our design: inference runs on CPU in under 7 minutes with only numpy, pandas, torch 2.9.1, torchvision, scikit-learn and opencv (no \texttt{transformers}); the model is built with no arguments and \texttt{model.pt} is loaded as a state dict, so every tensor needs a shape fixed in code; and \texttt{prepare\_data} must return one input per row, so all cleaning happens offline.
+
+\textbf{Highlights.}
+\begin{itemize}
+    \item \textbf{Data.} By walking both outlets' public XML sitemaps we built a dataset of \textbf{2,157,832 unique labelled headlines}, about 450 times the 4,800 provided links, and published it on Hugging Face.
+    \item \textbf{Model.} Our final model averages three classifiers: a hashed TF-IDF logistic regression, a fastText-style neural network, and a DistilBERT that we fine-tuned and then \textbf{re-implemented in plain PyTorch}, tokenizer included, because the backend has no \texttt{transformers}.
+    \item \textbf{Performance.} On \emph{val20}, a fixed 20\% of the provided links whose headlines we removed from all training data, the ensemble reaches \textbf{89.9\%} against \textbf{73.9\%} for the provided baseline. Its leaderboard score is \textbf{96.09\%} (baseline 75.5\%).
+    \item \textbf{Finding.} The leaderboard rewards memorization. An exact-match lookup of our crawled headlines scored 98.21\% on the leaderboard while its accuracy on unseen headlines did not change, which implies that about 85\% of test headlines appear verbatim in public sitemaps. We judged a lookup table to be exploiting this overlap, so our final model contains none, and we use val20 as our main metric.
+\end{itemize}
+
+\section{Core Components}
+
+\subsection{Data collection and dataset}
+
+\textbf{Protocol.} Both sites declare sitemap indexes in \texttt{robots.txt}. Sitemaps list every article URL with a date, so a few hundred requests replace millions of page loads. Fox News paginates articles newest first, 5,000 per page (334 pages back to 2014); NBC News splits them by month and type, plus a separate election-results sitemap. Our crawler (\texttt{src/crawl.py}) checks \texttt{robots.txt} before every request, waits 1.5\,s between requests, backs off on HTTP 429/503 and caches every file, so a rerun never hits a site twice. NBC's \texttt{robots.txt} disallows some automated agents, so team members ran the NBC crawl themselves from their own machines. Fox News live blogs (5\% of the provided Fox links) appear in no sitemap; Sihan Wang recovered their URLs from the Internet Archive's CDX index (URL strings only) together with a second sitemap crawl.
+
+\textbf{Cleaning} (\texttt{src/build\_dataset.py}). We keep only \texttt{foxnews.com} and \texttt{nbcnews.com} hosts, label each link by its host, and reduce it with the leaderboard's own reduction code, copied verbatim from \texttt{eval\_project\_b.py} into \texttt{preprocess.py} so that training and test inputs come from the same function. We then drop empty headlines, deduplicate on (headline, label) with provided rows taking priority, and drop 1,141 headlines that occur under both labels (for example \texttt{/live-updates}). No label comes from a model: every label is the link's host.
+
+\textbf{Checking coverage, not counts.} We measured what fraction of the provided headlines our crawl recovers, as a proxy for how well it matches the test distribution. A first NBC crawl skipped election pages and pre-2015 slideshows and recovered only 94\% of provided NBC headlines; adding both raised it to 99.9\%. On the Fox side the sitemaps recover 89.6\%, and the CDX links raise that to 93.9\% (120 of the 122 missing live-blog headlines).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrrrl}
+\toprule
+Subset & Fox News & NBC News & Total & Used for \\
+\midrule
+Provided (\texttt{url\_train.csv}, after dedup) & 2,353 & 2,308 & 4,661 & training, val20 \\
+Our sitemap crawl, all years & 1,581,435 & 570,237 & 2,151,672 & analyses (\S3) \\
+Teammate crawl (sitemaps + CDX), new only & 1,184 & 315 & 1,499 & training \\
+Training subset: Fox 2022+, NBC 2015+, live blogs & 261,512 & 372,512 & 634,024 & all three models \\
+\midrule
+\textbf{All unique headlines} & \textbf{1,584,972} & \textbf{572,860} & \textbf{2,157,832} & \\
+\bottomrule
+\end{tabular}
+\caption{Final dataset, published at \href{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}{huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}.}
+\label{tab:data}
+\end{table}
+
+\textbf{Splits.} For model selection on the provided links we use 5-fold \texttt{StratifiedGroupKFold}, grouped by reduced headline so duplicates never straddle folds. For everything else we hold out \emph{val20}: a fixed 20\% of the provided links (959 links, 49.6\% NBC), split by headline. Every val20 headline, including scraped copies, is removed from the training pool, so val20 measures accuracy on headlines a model has never seen. We train on Fox links from 2022 on and NBC links from 2015 on because Fox changed its URL style around 2022 (\S3) and the provided Fox links follow the new style.
+
+\subsection{Model design}
+
+Table~\ref{tab:models} lists the iterations; each row changes one thing.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{clcrr}
+\toprule
+Step & Model & Training data & val20 (unseen) & Leaderboard \\
+\midrule
+0 & Provided baseline: hashed bag-of-words EmbeddingBag + MLP & 3.7k provided & 73.9\% & 75.5\% \\
+1 & Hashed TF-IDF (word 1--3, char 1--5, length) + logistic regression & 3.7k provided & 82.1\% & -- \\
+2 & Same TF-IDF model & 637k & 88.5\% & 96.95\% \\
+3 & fastText-style network: sub-word EmbeddingBag + MLP & 637k & 88.4\% & -- \\
+4 & DistilBERT-base-uncased, fine-tuned, ported to plain PyTorch & 636k & 88.5\% & -- \\
+5 & \textbf{Ensemble of 2--4: mean of $P(\text{NBC})$ (final)} & 637k & \textbf{89.9\%} & \textbf{96.09\%} \\
+\midrule
+-- & TF-IDF + exact-match lookup of 2.16M crawled headlines (not final) & 2.16M & 88.4\% & 98.21\% \\
+\bottomrule
+\end{tabular}
+\caption{Model iterations. val20 excludes every val20 headline from training. Leaderboard: 8,000 hidden links.}
+\label{tab:models}
+\end{table}
+
+\textbf{TF-IDF + logistic regression (steps 1--2).} On the provided links, grouped 5-fold CV ranked word-plus-character n-grams first (81.1\%), ahead of character n-grams alone (79.4\%), word n-grams alone (78.6\%) and multinomial Naive Bayes (76.3\%). Fox slugs average 10.7 words against NBC's 7.6, so we added a headline-length token, which raised CV accuracy to 82.0\%. Logistic regression and a linear SVM tied; we kept logistic regression for its calibrated probabilities, with $C=10$ (accuracy was flat for $C\in[3,30]$). A fitted vocabulary has a data-dependent size, which the backend's shape-filtered loader would silently drop. We therefore hash n-grams with CRC32 into $2^{20}$ word and $2^{20}$ character buckets, so the idf, coefficient and bias tensors are fixed-size buffers. Weighting is sublinear tf $\times$ idf, L2-normalized per block, and the same \texttt{featurize} function runs at training and inference.
+
+\textbf{fastText-style network (step 3).} This is the baseline's architecture made stronger: hashed word unigrams and bigrams, character 3--5 grams and a length token in $2^{20}$ buckets, averaged by a 64-dimensional EmbeddingBag, then a 128-unit ReLU layer with dropout 0.2. We train with SparseAdam on the embeddings and Adam on the MLP, batch 256, linear learning-rate decay. The learning rate mattered most (2e-3, 5e-3, 1e-2 gave 87.5\%, 87.9\%, 88.1\%). Validation accuracy peaks at epoch 3--4 while training loss keeps falling (Fig.~\ref{fig:curves}b), so we keep the best epoch.
+
+\textbf{DistilBERT (step 4).} We fine-tuned \texttt{distilbert-base-uncased} on a Colab T4: AdamW at 5e-5, batch 256, 6\% warm-up then linear decay, mixed precision, at most 64 tokens, 2 epochs, evaluated 4 times per epoch; the best checkpoint (88.5\%) came at epoch 1.5. Porting it to the backend is described in \S3.1.
+
+\textbf{Ensemble (step 5).} One \texttt{Model} class holds the three sub-models and averages their $P(\text{NBC})$ with equal weights; their state dicts are merged into one \texttt{model.pt} under the prefixes \texttt{tfidf.}, \texttt{fasttext.}, \texttt{bert.}, as the course FAQ asks. The models agree on only 89--91\% of val20 headlines, so their errors differ enough for averaging to help. The file is 285\,MB (embeddings stored as float16); the official evaluator scores 8,000 links in 36.5\,s on a laptop CPU.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig_curves.pdf}
+\caption{(a) TF-IDF accuracy on val20 against training-set size; balanced points use equal links per class. (b) val20 accuracy per epoch for the two neural models. Dashed: provided baseline.}
+\label{fig:curves}
+\end{figure}
+
+\subsection{Evaluation}
+
+The metric is accuracy, as on the leaderboard; val20 is nearly balanced, so accuracy is not misleading. We selected models in three stages: grouped 5-fold CV on the provided links for features and hyperparameters; val20 for anything trained on the scraped pool (for a fair comparison we retrained the provided baseline on the same 80\%: 73.9\% on val20, 74.7\% in CV); and a run of the course's \texttt{eval\_project\_b.py} on our three files before every submission, which checks that every buffer loads, the row count matches and the runtime fits. We submitted only after a change helped on val20, and chose the final model on val20, not on the leaderboard.
+
+\textbf{Results.} Figure~\ref{fig:curves}a shows that each tripling of the training set adds about 3 points below 60k links and about 1 point above, with no plateau at 637k; 3,731 provided links alone (82.1\%) beat 4,000 scraped links (78.0\%), which we read as distribution match. Every pair of models beats each single model on val20 (TF-IDF + fastText 89.5\%, TF-IDF + DistilBERT 89.4\%, fastText + DistilBERT 88.9\%), and all three together are best at 89.9\%, 16 points above the baseline. With 959 validation links one standard error is about 1 point, so the 1.4-point ensemble gain is real but modest. The submitted weights add val20 back into the training data, so they score 93.0\% on val20; the 89.9\% comes from the same recipe with val20 excluded.
+
+\textbf{Ablations} (TF-IDF, 637k links, val20). Natural class ratio (58.8\% NBC) 88.4\%; \texttt{class\_weight=balanced} 87.9\%; downsampled to 250k per class 86.7\%; provided links up-weighted $3\times$ or $10\times$ 88.3\%. Balancing hurt: the extra NBC links carried more signal than the skewed prior cost.
+
+\section{Exploratory Components}
+
+\subsection{Code: DistilBERT and its tokenizer in plain PyTorch}
+
+\textbf{Motivation.} A pretrained transformer reads headlines as language rather than as n-gram counts, but the backend cannot import \texttt{transformers}. \textbf{Approach.} We re-implemented DistilBERT (embeddings, 6 transformer blocks, classification head) in about 200 lines of PyTorch, with module names identical to Hugging Face's, so the fine-tuned state dict loads with no key mapping. We also re-implemented the WordPiece tokenizer: BERT's basic tokenization (lower-casing, accent stripping, punctuation and CJK splitting) followed by greedy longest-match sub-words. \textbf{Challenge.} The backend builds \texttt{Model()} with no arguments and loads only state-dict tensors, so the 30,522-token vocabulary cannot be a separate file. We store it inside \texttt{model.pt} as a fixed-size \texttt{uint8} buffer and decode it on first use. \textbf{Validation} (\texttt{experiments/verify\_bert\_port.py}): our tokenizer matched Hugging Face's on all 966 test strings, including accents, curly quotes and CJK, and logits matched with a maximum difference of 0.0. DistilBERT takes about 25 of the 420 allowed seconds on the 8,000-link test set. The same constraint motivated the hashed, fixed-shape TF-IDF in \S2.2, which turns a scikit-learn pipeline into a pure-PyTorch module.
+
+\subsection{Datasets: 2.16 million labelled headlines}
+
+The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy still rising at 637k. Our dataset (Table~\ref{tab:data}) is collected entirely from public sitemaps with a polite, cached crawler, labelled by host, reduced exactly as the leaderboard reduces test links, and deduplicated, with ambiguous headlines removed. Each row keeps the article date, which makes time-based analyses like the one below possible. Fox outnumbers NBC about 2.8 to 1. We release it as parquet together with our train80/val20 split, and every step is rebuilt by \texttt{src/crawl.py} and \texttt{src/build\_dataset.py}.
+
+\subsection{Analysis: memorization, scale and drift}
+
+\textbf{Question.} How much of a leaderboard score is generalization, and how much is recall of headlines already seen in training? \textbf{Design.} We placed an exact-match lookup of all 2.16M crawled headlines in front of the TF-IDF model, submitted it once, and compared it with the same model without the lookup on both the leaderboard and val20.
+
+\textbf{Recall, not learning.} The lookup raised the leaderboard from 96.95\% to 98.21\% while val20 stayed at 88.4\%. If lookup hits are always right and misses score 88.4\%, then $0.982 = f + (1-f)\cdot 0.884$ gives $f \approx 0.85$: about 85\% of test headlines appear verbatim in public sitemaps. Growing the lookup from 637k to 2.16M headlines added only 0.09 points, so the missing test headlines are not in the older archive. The same effect explains why every model trained on scraped data scores far higher on the leaderboard than on val20, and why the leaderboard ranks models by memorization: the ensemble scored 96.34\%, \emph{below} the TF-IDF model alone (96.95\%), although it is 1.4 points better on unseen headlines. The final TF-IDF is weakly regularized and gets 98.4\% of its own training headlines right, while the neural models are stopped at their best val20 epoch and averaging dilutes the recall. Sihan Wang's parallel wide-and-deep network, trained 8 epochs without early stopping, shows the same pattern: 97.84\% on the leaderboard, about 85\% on his held-out headlines. We kept the ensemble because val20 measures the ability we care about.
+
+\textbf{Fox changed how it writes links.} On 8,000 random scraped links, 4,915 of them Fox articles from 2014--2021, the ensemble scores only 51.9\%. Older Fox slugs keep function words (\texttt{texas-man-accused-of-attempting-to-kill-judge-found-guilty}); post-2022 Fox slugs drop them, so a model trained on recent links reads old Fox headlines as NBC. The test set follows the provided links, which we recover almost entirely from the 2022+ crawl, so this drift does not hurt our score. It does show that the classifier partly learns each outlet's URL style rather than its editorial voice.
+
+\textbf{Limitations.} val20 has 959 links, so differences under about 2 points are uncertain, and we picked the best epoch of the two neural models on val20, which flatters them slightly. A time-split evaluation would show how fast accuracy decays as URL styles change. Next steps: ensemble weights fitted by cross-validation, a larger transformer within the CPU budget, and article titles scraped from the pages, which carry words the slugs drop.
+
+\section{Team Contributions}
+% TODO: each member please confirm or edit your own line.
+\begin{itemize}
+    \item \textbf{Yuxin Gao}: sitemap crawler and dataset pipeline, TF-IDF and fastText models, DistilBERT fine-tuning and plain-PyTorch port, ensemble packaging and leaderboard submissions, memorization and drift analyses, report.
+    \item \textbf{Sihan Wang}: second sitemap crawl and Internet Archive CDX recovery of Fox live-blog links, parallel wide-and-deep model (\href{https://github.com/33sihan/519-final-project}{github.com/33sihan/519-final-project}).
+    \item \textbf{Weiyi Fan}: TF-IDF feature and classifier experiments and an independent crawl (\href{https://github.com/yifan9898/cis5190-projB}{github.com/yifan9898/cis5190-projB}).
+\end{itemize}
+
+\textbf{Code:} \href{https://github.com/EvelynGao233/519}{github.com/EvelynGao233/519}. \textbf{Dataset:} \href{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}{huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}. \textbf{Weights:} \href{https://huggingface.co/Potatodawang/fox-nbc-headline-classifier}{huggingface.co/Potatodawang/fox-nbc-headline-classifier}.
+
+\clearpage
+\section{(Optional, not included within 5 page limit) Acknowledgments of help received from outside of the project team}
+
+\textbf{Use of AI tools.} We used Claude Code (Anthropic) as a coding assistant: to help write and debug the sitemap crawler, the dataset builder, the training scripts, the plain-PyTorch DistilBERT port and its verification script, the plotting scripts, and to help draft and edit this report. We reviewed, ran and can explain all submitted code, and every number in this report comes from our own runs (\texttt{experiments/results/}). No LLM was used to label data: every label is the link's host. The hidden test set was never used to prompt or train anything; the only use of the leaderboard beyond scoring our models was the single lookup submission analysed in \S3.3, which is not our final model.
+% TODO: teammates, add any AI tools you used and what for.
+
+\textbf{Leaderboard note.} The leaderboard keeps each team's best score, so our Group ID's top entry is the lookup submission (98.21\%) or the teammate model (97.84\%), not our final ensemble (96.09\%). Both are described above; the ensemble in \texttt{submission\_final/} is the model we stand behind.
+
+\section{(Optional, not included within 5 page limit) Suggestions for future iterations of this project}
+
+Hold out test links that are not listed in the outlets' public sitemaps, or links from a later time period. About 85\% of the current test headlines appear verbatim in public sitemaps, so the leaderboard partly measures crawl coverage and memorization rather than generalization.
+
+\end{document}
