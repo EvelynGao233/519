@@ -27,8 +27,11 @@ WEIGHTS = ROOT / "submission_final" / "model.pt"
 WEIGHTS_URL = ("https://huggingface.co/Potatodawang/fox-nbc-headline-classifier"
                "/resolve/main/final/model.pt")
 
-# Links from val20: their headlines were removed from all training data, so the model
-# has never seen them. The last one is a miss, kept on purpose.
+# Links from our validation split (val20). fastText and DistilBERT were trained without
+# these headlines, but the submitted TF-IDF model was retrained on all data, val20
+# included, so these are not unseen by the whole ensemble. For links no member has
+# seen, pass ones published after training on the command line. The last one is a
+# miss, kept on purpose.
 EXAMPLES = [
     ("https://www.foxnews.com/opinion/david-marcus-now-time-nuke-filibuster", "FoxNews"),
     ("https://www.nbcnews.com/select/shopping/best-portable-blenders-rcna99130", "NBC"),
