@@ -102,7 +102,7 @@ It prints the prediction and each model's P(NBC) (TF-IDF, fastText, DistilBERT) 
 ## Team
 
 Yuxin Gao, Sihan Wang ([parallel wide-and-deep model and crawl](https://github.com/33sihan/519-final-project)),
-Weiyi Fan ([TF-IDF experiments and crawl](https://github.com/yifan9898/cis5190-projB)).
+Yifan Wei ([TF-IDF experiments and crawl](https://github.com/yifan9898/cis5190-projB)).
 
 ## Report
 
