@@ -17,6 +17,7 @@
 \usepackage{color}
 \usepackage{xcolor}
 \usepackage{booktabs}
+\usepackage{xurl}
 
 
 
@@ -56,7 +57,7 @@
 
 \section{Introduction}
 
-The task is binary: given only the headline part of a news link (for example \texttt{/biden-signs-infrastructure-bill}), predict whether the article is from Fox News or NBC News. The leaderboard strips the website name, the section and every word containing a digit, so a model sees nothing but headline words. Three rules of the backend shaped our design: inference runs on CPU in under 7 minutes with only numpy, pandas, torch 2.9.1, torchvision, scikit-learn and opencv (no \texttt{transformers}); the model is built with no arguments and \texttt{model.pt} is loaded as a state dict, so every tensor needs a shape fixed in code; and \texttt{prepare\_data} must return one input per row, so all cleaning happens offline.
+The task is binary: given only the headline part of a news link (for example \nolinkurl{/biden-signs-infrastructure-bill}), predict whether the article is from Fox News or NBC News. The leaderboard strips the website name, the section and every word containing a digit, so a model sees nothing but headline words. Three rules of the backend shaped our design: inference runs on CPU in under 7 minutes with only numpy, pandas, torch 2.9.1, torchvision, scikit-learn and opencv (no \texttt{transformers}); the model is built with no arguments and \texttt{model.pt} is loaded as a state dict, so every tensor needs a shape fixed in code; and \texttt{prepare\_data} must return one input per row, so all cleaning happens offline.
 
 \textbf{Highlights.}
 \begin{itemize}
@@ -90,7 +91,7 @@ Training subset: Fox 2022+, NBC 2015+, live blogs & 261,512 & 372,512 & 634,024 
 \textbf{All unique headlines} & \textbf{1,584,972} & \textbf{572,860} & \textbf{2,157,832} & \\
 \bottomrule
 \end{tabular}
-\caption{Final dataset, published at \href{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}{huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}.}
+\caption{Final dataset, published at \url{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}.}
 \label{tab:data}
 \end{table}
 
@@ -102,6 +103,7 @@ Table~\ref{tab:models} lists the iterations; each row changes one thing.
 
 \begin{table}[h]
 \centering\small
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{clcrr}
 \toprule
 Step & Model & Training data & val20 (unseen) & Leaderboard \\
@@ -115,7 +117,7 @@ Step & Model & Training data & val20 (unseen) & Leaderboard \\
 \midrule
 -- & TF-IDF + exact-match lookup of 2.16M crawled headlines (not final) & 2.16M & 88.4\% & 98.21\% \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Model iterations. val20 excludes every val20 headline from training. Leaderboard: 8,000 hidden links.}
 \label{tab:models}
 \end{table}
@@ -159,7 +161,7 @@ The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy stil
 
 \textbf{Recall, not learning.} The lookup raised the leaderboard from 96.95\% to 98.21\% while val20 stayed at 88.4\%. If lookup hits are always right and misses score 88.4\%, then $0.982 = f + (1-f)\cdot 0.884$ gives $f \approx 0.85$: about 85\% of test headlines appear verbatim in public sitemaps. Growing the lookup from 637k to 2.16M headlines added only 0.09 points, so the missing test headlines are not in the older archive. The same effect explains why every model trained on scraped data scores far higher on the leaderboard than on val20, and why the leaderboard ranks models by memorization: the ensemble scored 96.34\%, \emph{below} the TF-IDF model alone (96.95\%), although it is 1.4 points better on unseen headlines. The final TF-IDF is weakly regularized and gets 98.4\% of its own training headlines right, while the neural models are stopped at their best val20 epoch and averaging dilutes the recall. Sihan Wang's parallel wide-and-deep network, trained 8 epochs without early stopping, shows the same pattern: 97.84\% on the leaderboard, about 85\% on his held-out headlines. We kept the ensemble because val20 measures the ability we care about.
 
-\textbf{Fox changed how it writes links.} On 8,000 random scraped links, 4,915 of them Fox articles from 2014--2021, the ensemble scores only 51.9\%. Older Fox slugs keep function words (\texttt{texas-man-accused-of-attempting-to-kill-judge-found-guilty}); post-2022 Fox slugs drop them, so a model trained on recent links reads old Fox headlines as NBC. The test set follows the provided links, which we recover almost entirely from the 2022+ crawl, so this drift does not hurt our score. It does show that the classifier partly learns each outlet's URL style rather than its editorial voice.
+\textbf{Fox changed how it writes links.} On 8,000 random scraped links, 4,915 of them Fox articles from 2014--2021, the ensemble scores only 51.9\%. Older Fox slugs keep function words (\nolinkurl{texas-man-accused-of-attempting-to-kill-judge-found-guilty}); post-2022 Fox slugs drop them, so a model trained on recent links reads old Fox headlines as NBC. The test set follows the provided links, which we recover almost entirely from the 2022+ crawl, so this drift does not hurt our score. It does show that the classifier partly learns each outlet's URL style rather than its editorial voice.
 
 \textbf{Limitations.} val20 has 959 links, so differences under about 2 points are uncertain, and we picked the best epoch of the two neural models on val20, which flatters them slightly. A time-split evaluation would show how fast accuracy decays as URL styles change. Next steps: ensemble weights fitted by cross-validation, a larger transformer within the CPU budget, and article titles scraped from the pages, which carry words the slugs drop.
 
@@ -167,11 +169,11 @@ The provided 4,800 links are too few: Fig.~\ref{fig:curves}a shows accuracy stil
 % TODO: each member please confirm or edit your own line.
 \begin{itemize}
     \item \textbf{Yuxin Gao}: sitemap crawler and dataset pipeline, TF-IDF and fastText models, DistilBERT fine-tuning and plain-PyTorch port, ensemble packaging and leaderboard submissions, memorization and drift analyses, report.
-    \item \textbf{Sihan Wang}: second sitemap crawl and Internet Archive CDX recovery of Fox live-blog links, parallel wide-and-deep model (\href{https://github.com/33sihan/519-final-project}{github.com/33sihan/519-final-project}).
-    \item \textbf{Weiyi Fan}: TF-IDF feature and classifier experiments and an independent crawl (\href{https://github.com/yifan9898/cis5190-projB}{github.com/yifan9898/cis5190-projB}).
+    \item \textbf{Sihan Wang}: second sitemap crawl and Internet Archive CDX recovery of Fox live-blog links, parallel wide-and-deep model (\url{https://github.com/33sihan/519-final-project}).
+    \item \textbf{Weiyi Fan}: TF-IDF feature and classifier experiments and an independent crawl (\url{https://github.com/yifan9898/cis5190-projB}).
 \end{itemize}
 
-\textbf{Code:} \href{https://github.com/EvelynGao233/519}{github.com/EvelynGao233/519}. \textbf{Dataset:} \href{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}{huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}. \textbf{Weights:} \href{https://huggingface.co/Potatodawang/fox-nbc-headline-classifier}{huggingface.co/Potatodawang/fox-nbc-headline-classifier}.
+\textbf{Code:} \url{https://github.com/EvelynGao233/519}. \textbf{Dataset:} \url{https://huggingface.co/datasets/Potatodawang/fox-nbc-headline-links}. \textbf{Weights:} \url{https://huggingface.co/Potatodawang/fox-nbc-headline-classifier}.
 
 \clearpage
 \section{(Optional, not included within 5 page limit) Acknowledgments of help received from outside of the project team}
