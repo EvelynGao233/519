@@ -38,7 +38,7 @@ src/
   make_colab_notebook.py  generates notebooks/finetune_distilbert.ipynb
   build_final.py      merges the three models into submission_final/ (one model.py + one model.pt)
 notebooks/finetune_distilbert.ipynb   DistilBERT fine-tuning on a Colab T4
-experiments/        CV comparisons, learning curve, ensemble evaluation, port verification, results/
+experiments/        CV comparisons, learning curve, ensemble evaluation, port verification, demo.py, results/
 data/raw/url_train.csv, data/splits/{train80,val20}.csv
 data/teammate/      (not in git) sihan_scraped_dated.csv, sihan_cdx.csv from
                     github.com/33sihan/519-final-project; build_dataset.py merges them if present
@@ -86,6 +86,18 @@ python -m venv .venv
    ```bash
    python eval_project_b.py --model submission_final/model.py --preprocess submission_final/preprocess.py --weights submission_final/model.pt --csv data/splits/val20.csv
    ```
+
+## Demo
+
+Classify a few held-out links (or your own) with the final ensemble. The weights are
+downloaded from Hugging Face on the first run if `submission_final/model.pt` is missing.
+
+```bash
+python experiments/demo.py
+python experiments/demo.py https://www.nbcnews.com/... /some-headline-words
+```
+
+It prints the prediction and each model's P(NBC) (TF-IDF, fastText, DistilBERT) and their average.
 
 ## Team
 
