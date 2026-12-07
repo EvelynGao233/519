@@ -28,6 +28,7 @@ submission_final/   leaderboard files: model.py (3-model ensemble), preprocess.p
 submission/         TF-IDF + logistic regression alone (model.py, preprocess.py, model.pt 16 MB)
 submission_nn/      fastText-style network (model.py, preprocess.py)
 submission_bert/    DistilBERT + WordPiece tokenizer in plain PyTorch (model.py), training history
+explore/            extra TF-IDF + slug meta features, not in the ensemble (see Team)
 src/
   crawl.py            polite sitemap crawler (robots.txt, 1.5 s delay, cached)
   build_dataset.py    merge, reduce exactly like the leaderboard, dedupe, drop ambiguous headlines
@@ -103,6 +104,35 @@ It prints the prediction and each model's P(NBC) (TF-IDF, fastText, DistilBERT) 
 
 Yuxin Gao, Sihan Wang ([parallel wide-and-deep model and crawl](https://github.com/33sihan/519-final-project)),
 Yifan Wei ([TF-IDF experiments and crawl](https://github.com/yifan9898/cis5190-projB)).
+
+### Explore model: section-aligned TF-IDF (Yifan Wei)
+
+`explore/` holds an extra TF-IDF model that we tried but did not put in the submitted ensemble.
+It tests whether better-matched training data can replace sheer volume.
+
+- **What it is:** hashed word 1–2-gram and char 2–5-gram TF-IDF plus slug-shape meta features
+  (word count, character length, last-word length, first and last word, a stray `s`), fed to a
+  logistic regression and exported as a single `nn.Module` (`explore/model.py`, `explore/preprocess.py`).
+- **What we found:** splitting its errors by URL section showed that NBC video links were badly
+  under-covered by the scraped data.
+- **What we changed:** scraped NBC video pages specifically, recovered Fox live-news links from the
+  Internet Archive CDX index, and reweighted scraped links per label so each section appears as often
+  as in the provided links.
+- **Result on val20:** trained on about 136k section-aligned links with every val20 headline removed,
+  it reaches 88.6%, on par with the 637k-link TF-IDF (88.5%).
+- **Diversity:** its errors overlap less with fastText and DistilBERT (0.44–0.49) than those two
+  overlap with each other (0.54). Adding it to fastText + DistilBERT raises val20 from 88.9% to 90.2%,
+  but the gain is not significant on 959 links (McNemar p ≈ 0.07), so the submission is unchanged.
+
+Run the analysis with honest weights (all trained without val20):
+
+```bash
+python experiments/explore_diversity_val20.py --tfidf <honest tfidf model.pt> \
+    --nn submission_nn/model.pt --bert submission_bert/model.pt --explore <honest explore model.pt>
+```
+
+Training code, scrapers and the honest explore weights recipe (`train_linear.py --exclude data/splits/val20.csv`)
+are in [yifan9898/cis5190-projB](https://github.com/yifan9898/cis5190-projB).
 
 ## Report
 
